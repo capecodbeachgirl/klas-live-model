@@ -1,6 +1,6 @@
 {
   "date": "2026-11-28",
-  "updated_at_local": "2026-11-28T14:25:59.117567-08:00",
+  "updated_at_local": "2026-11-28T14:27:43.513805-08:00",
   "latest_metar_time": "2026-11-28T13:56:00-08:00",
   "latest_temp_f": 64.0,
   "latest_precise_temp_f": 64.04,
@@ -177,16 +177,16 @@
       "strike_type": "between",
       "floor_strike": 67.0,
       "cap_strike": 68.0,
-      "yes_bid": 0.18,
-      "yes_ask": 0.2,
-      "last_price": 0.18,
-      "market_mid": 0.19,
+      "yes_bid": 0.14,
+      "yes_ask": 0.23,
+      "last_price": 0.28,
+      "market_mid": 0.185,
       "close_time": "2026-11-29T09:00:00Z",
       "occurrence_datetime": "2026-11-29T15:00:00Z",
       "updated_time": "2026-11-27T15:00:01.64324Z",
       "model_probability": 0.7895073576455534,
-      "edge_vs_ask": 0.5895073576455534,
-      "difference": 0.5995073576455534
+      "edge_vs_ask": 0.5595073576455534,
+      "difference": 0.6045073576455533
     },
     {
       "ticker": "KXHIGHTLV-26NOV28-B69.5",
@@ -196,16 +196,16 @@
       "strike_type": "between",
       "floor_strike": 69.0,
       "cap_strike": 70.0,
-      "yes_bid": 0.01,
+      "yes_bid": 0.0,
       "yes_ask": 0.02,
       "last_price": 0.01,
-      "market_mid": 0.015,
+      "market_mid": 0.01,
       "close_time": "2026-11-29T09:00:00Z",
       "occurrence_datetime": "2026-11-29T15:00:00Z",
       "updated_time": "2026-11-27T15:00:01.64324Z",
       "model_probability": 0.1113243761996161,
       "edge_vs_ask": 0.0913243761996161,
-      "difference": 0.0963243761996161
+      "difference": 0.10132437619961611
     },
     {
       "ticker": "KXHIGHTLV-26NOV28-T67",
@@ -215,16 +215,16 @@
       "strike_type": "less",
       "floor_strike": null,
       "cap_strike": 67.0,
-      "yes_bid": 0.74,
-      "yes_ask": 0.83,
-      "last_price": 0.83,
-      "market_mid": 0.7849999999999999,
+      "yes_bid": 0.76,
+      "yes_ask": 0.84,
+      "last_price": 0.85,
+      "market_mid": 0.8,
       "close_time": "2026-11-29T09:00:00Z",
       "occurrence_datetime": "2026-11-29T15:00:00Z",
       "updated_time": "2026-11-27T15:00:01.64324Z",
       "model_probability": 0.06461932181701856,
-      "edge_vs_ask": -0.7653806781829814,
-      "difference": -0.7203806781829813
+      "edge_vs_ask": -0.7753806781829814,
+      "difference": -0.7353806781829815
     },
     {
       "ticker": "KXHIGHTLV-26NOV28-B71.5",
@@ -234,16 +234,16 @@
       "strike_type": "between",
       "floor_strike": 71.0,
       "cap_strike": 72.0,
-      "yes_bid": 0.01,
-      "yes_ask": 0.02,
+      "yes_bid": 0.0,
+      "yes_ask": 0.01,
       "last_price": 0.01,
-      "market_mid": 0.015,
+      "market_mid": 0.005,
       "close_time": "2026-11-29T09:00:00Z",
       "occurrence_datetime": "2026-11-29T15:00:00Z",
       "updated_time": "2026-11-27T15:00:01.64324Z",
       "model_probability": 0.0345489443378119,
-      "edge_vs_ask": 0.014548944337811901,
-      "difference": 0.019548944337811902
+      "edge_vs_ask": 0.0245489443378119,
+      "difference": 0.0295489443378119
     },
     {
       "ticker": "KXHIGHTLV-26NOV28-B73.5",
@@ -313,16 +313,16 @@
     "strike_type": "between",
     "floor_strike": 67.0,
     "cap_strike": 68.0,
-    "yes_bid": 0.18,
-    "yes_ask": 0.2,
-    "last_price": 0.18,
-    "market_mid": 0.19,
+    "yes_bid": 0.14,
+    "yes_ask": 0.23,
+    "last_price": 0.28,
+    "market_mid": 0.185,
     "close_time": "2026-11-29T09:00:00Z",
     "occurrence_datetime": "2026-11-29T15:00:00Z",
     "updated_time": "2026-11-27T15:00:01.64324Z",
     "model_probability": 0.7895073576455534,
-    "edge_vs_ask": 0.5895073576455534,
-    "difference": 0.5995073576455534
+    "edge_vs_ask": 0.5595073576455534,
+    "difference": 0.6045073576455533
   },
   "research_status": "EDGE WATCH \u2014 WEATHER RISK MEDIUM",
   "satellite": {
@@ -343,7 +343,7 @@
   },
   "wethr": {
     "available": false,
-    "collected_at_local": "2026-11-28T14:25:54.824783-08:00",
+    "collected_at_local": "2026-11-28T14:27:39.115762-08:00",
     "models": {
       "HRRR": {
         "available": false,
