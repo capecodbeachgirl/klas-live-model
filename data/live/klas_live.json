@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "updated_at_local": "2026-12-04T01:35:02.733656-08:00",
+  "updated_at_local": "2026-12-04T01:38:08.106035-08:00",
   "latest_metar_time": "2026-12-04T00:56:00-08:00",
   "latest_temp_f": 57.0,
   "latest_precise_temp_f": 57.02,
@@ -333,8 +333,8 @@
     "mean_cloud_fraction_2h": 0.875,
     "cloud_fraction_trend_2h": null,
     "latest_cloud_fraction_below_20000": 0.875,
-    "geocolor_image_url": "https://cdn.star.nesdis.noaa.gov/WFO/vef/GEOCOLOR/20263380900_GOES18-ABI-vef-GEOCOLOR-600x600.jpg",
-    "geocolor_time_utc": "2026-12-04T09:00:00+00:00",
+    "geocolor_image_url": "https://cdn.star.nesdis.noaa.gov/WFO/vef/GEOCOLOR/20263380910_GOES18-ABI-vef-GEOCOLOR-600x600.jpg",
+    "geocolor_time_utc": "2026-12-04T09:10:00+00:00",
     "infrared_image_url": "https://cdn.star.nesdis.noaa.gov/WFO/vef/13/20263380910_GOES18-ABI-vef-13-600x600.jpg",
     "infrared_time_utc": "2026-12-04T09:10:00+00:00",
     "errors": [],
@@ -343,7 +343,7 @@
   },
   "wethr": {
     "available": false,
-    "collected_at_local": "2026-12-04T01:34:58.181443-08:00",
+    "collected_at_local": "2026-12-04T01:38:05.475701-08:00",
     "models": {
       "HRRR": {
         "available": false,
