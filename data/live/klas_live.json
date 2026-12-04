@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "updated_at_local": "2026-12-04T15:04:10.411131-08:00",
+  "updated_at_local": "2026-12-04T15:08:22.921361-08:00",
   "latest_metar_time": "2026-12-04T14:56:00-08:00",
   "latest_temp_f": 57.0,
   "latest_precise_temp_f": 57.02,
@@ -124,8 +124,8 @@
   },
   "radar": {
     "available": true,
-    "latest_time_utc": "2026-12-04T22:44:13+00:00",
-    "prior_time_utc": "2026-12-04T22:14:13+00:00",
+    "latest_time_utc": "2026-12-04T22:50:58+00:00",
+    "prior_time_utc": "2026-12-04T22:20:58+00:00",
     "current": {
       "echo_fraction_by_radius": {
         "0": 0.0,
@@ -180,15 +180,15 @@
       "floor_strike": 60.0,
       "cap_strike": 61.0,
       "yes_bid": 0.0,
-      "yes_ask": 0.02,
+      "yes_ask": 0.01,
       "last_price": 0.01,
-      "market_mid": 0.01,
+      "market_mid": 0.005,
       "close_time": "2026-12-05T09:00:00Z",
       "occurrence_datetime": "2026-12-05T15:00:00Z",
       "updated_time": "2026-12-03T15:00:02.748795Z",
       "model_probability": 0.20905459387483355,
-      "edge_vs_ask": 0.18905459387483356,
-      "difference": 0.19905459387483354
+      "edge_vs_ask": 0.19905459387483354,
+      "difference": 0.20405459387483355
     },
     {
       "ticker": "KXHIGHTLV-26DEC04-B62.5",
@@ -217,16 +217,16 @@
       "strike_type": "between",
       "floor_strike": 56.0,
       "cap_strike": 57.0,
-      "yes_bid": 0.06,
-      "yes_ask": 0.11,
-      "last_price": 0.05,
-      "market_mid": 0.08499999999999999,
+      "yes_bid": 0.05,
+      "yes_ask": 0.14,
+      "last_price": 0.14,
+      "market_mid": 0.095,
       "close_time": "2026-12-05T09:00:00Z",
       "occurrence_datetime": "2026-12-05T15:00:00Z",
       "updated_time": "2026-12-03T15:00:02.748795Z",
       "model_probability": 0.017976031957390146,
-      "edge_vs_ask": -0.09202396804260986,
-      "difference": -0.06702396804260985
+      "edge_vs_ask": -0.12202396804260987,
+      "difference": -0.07702396804260986
     },
     {
       "ticker": "KXHIGHTLV-26DEC04-T63",
@@ -294,15 +294,15 @@
     "floor_strike": 60.0,
     "cap_strike": 61.0,
     "yes_bid": 0.0,
-    "yes_ask": 0.02,
+    "yes_ask": 0.01,
     "last_price": 0.01,
-    "market_mid": 0.01,
+    "market_mid": 0.005,
     "close_time": "2026-12-05T09:00:00Z",
     "occurrence_datetime": "2026-12-05T15:00:00Z",
     "updated_time": "2026-12-03T15:00:02.748795Z",
     "model_probability": 0.20905459387483355,
-    "edge_vs_ask": 0.18905459387483356,
-    "difference": 0.19905459387483354
+    "edge_vs_ask": 0.19905459387483354,
+    "difference": 0.20405459387483355
   },
   "research_status": "LARGE MODEL/MARKET GAP",
   "satellite": {
@@ -313,17 +313,19 @@
     "mean_cloud_fraction_2h": 0.5,
     "cloud_fraction_trend_2h": 0.0,
     "latest_cloud_fraction_below_20000": 0.5,
-    "geocolor_image_url": "https://cdn.star.nesdis.noaa.gov/WFO/vef/GEOCOLOR/20263382230_GOES18-ABI-vef-GEOCOLOR-600x600.jpg",
-    "geocolor_time_utc": "2026-12-04T22:30:00+00:00",
+    "geocolor_image_url": null,
+    "geocolor_time_utc": null,
     "infrared_image_url": "https://cdn.star.nesdis.noaa.gov/WFO/vef/13/20263382240_GOES18-ABI-vef-13-600x600.jpg",
     "infrared_time_utc": "2026-12-04T22:40:00+00:00",
-    "errors": [],
+    "errors": [
+      "GeoColor: 504 Server Error: Gateway Timeout for url: https://www.star.nesdis.noaa.gov/goes/wfo.php?wfo=vef"
+    ],
     "image_note": "GOES images are a visual cross-check in this version. The shading label uses KLAS-observed sky cover and does not alter the validated temperature prediction.",
     "source": "NOAA/NESDIS/STAR GOES imagery + KLAS METAR sky cover"
   },
   "wethr": {
     "available": false,
-    "collected_at_local": "2026-12-04T15:04:03.233757-08:00",
+    "collected_at_local": "2026-12-04T15:07:47.448440-08:00",
     "models": {
       "HRRR": {
         "available": false,
@@ -374,7 +376,7 @@
   "historical_analogs": {
     "available": false
   },
-  "next_update_local": "2026-12-04T15:05:00-08:00",
+  "next_update_local": "2026-12-04T15:20:00-08:00",
   "model_accuracy": {
     "7_day": [
       {
