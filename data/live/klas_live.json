@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "updated_at_local": "2026-12-05T14:39:11.702579-08:00",
+  "updated_at_local": "2026-12-05T14:40:29.624205-08:00",
   "latest_metar_time": "2026-12-05T13:56:00-08:00",
   "latest_temp_f": 58.0,
   "latest_precise_temp_f": 57.92,
@@ -282,8 +282,8 @@
   "model_method": "nws_anchored",
   "model_bundle": "h14.joblib",
   "observed_floor_f": 58.0,
-  "model_predicted_high_f": 58.204924609515864,
-  "model_correction_f": 1.2049246095158637,
+  "model_predicted_high_f": 58.20492460951587,
+  "model_correction_f": 1.2049246095158708,
   "likely_low_f": 58,
   "likely_high_f": 60,
   "confidence": "MEDIUM",
@@ -334,7 +334,7 @@
   },
   "wethr": {
     "available": false,
-    "collected_at_local": "2026-12-05T14:39:03.412978-08:00",
+    "collected_at_local": "2026-12-05T14:40:23.523422-08:00",
     "models": {
       "HRRR": {
         "available": false,
@@ -561,7 +561,7 @@
       "latest_precise_temp_f": 57.92,
       "latest_temp_f": 58.0,
       "six_hour_max_f": 55.0,
-      "model_predicted_high_f": 58.204924609515864,
+      "model_predicted_high_f": 58.20492460951587,
       "nws_am_forecast_high_f": 57.0,
       "weather_risk": "MEDIUM"
     }
