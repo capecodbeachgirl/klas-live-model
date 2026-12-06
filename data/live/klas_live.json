@@ -1,17 +1,17 @@
 {
   "date": "2026-12-06",
-  "updated_at_local": "2026-12-06T05:16:08.488414-08:00",
-  "latest_metar_time": "2026-12-06T04:56:00-08:00",
-  "latest_temp_f": 42.0,
-  "latest_precise_temp_f": 42.08,
-  "latest_dewpoint_f": 29.0,
-  "raw_metar_peak_f": 49.0,
-  "precise_metar_peak_f": 48.92,
-  "six_hour_max_f": null,
-  "six_hour_max_report_time": "2026-12-06T03:56:00-08:00",
+  "updated_at_local": "2026-12-06T14:42:52.002404-08:00",
+  "latest_metar_time": "2026-12-06T13:56:00-08:00",
+  "latest_temp_f": 56.0,
+  "latest_precise_temp_f": 55.94,
+  "latest_dewpoint_f": 25.0,
+  "raw_metar_peak_f": 56.0,
+  "precise_metar_peak_f": 55.94,
+  "six_hour_max_f": 50,
+  "six_hour_max_report_time": "2026-12-06T09:56:00-08:00",
   "nws_am_forecast_high_f": 56.0,
   "nws_am_issued_at": "2026-12-06T02:01:00-08:00",
-  "checkpoint_hour": null,
+  "checkpoint_hour": 14,
   "weather_risk": "LOW",
   "weather_reasons": [
     "No major live weather disruption signal"
@@ -25,78 +25,6 @@
   "nws_live_forecast": {
     "available": true,
     "hours": [
-      {
-        "time": "2026-12-06T05:00:00-08:00",
-        "temp_f": 41.0,
-        "pop_pct": 0.0,
-        "short_forecast": "Partly Cloudy",
-        "wind_speed": "7 mph",
-        "wind_direction": "W"
-      },
-      {
-        "time": "2026-12-06T06:00:00-08:00",
-        "temp_f": 40.0,
-        "pop_pct": 0.0,
-        "short_forecast": "Mostly Sunny",
-        "wind_speed": "6 mph",
-        "wind_direction": "W"
-      },
-      {
-        "time": "2026-12-06T07:00:00-08:00",
-        "temp_f": 39.0,
-        "pop_pct": 0.0,
-        "short_forecast": "Mostly Sunny",
-        "wind_speed": "6 mph",
-        "wind_direction": "WNW"
-      },
-      {
-        "time": "2026-12-06T08:00:00-08:00",
-        "temp_f": 43.0,
-        "pop_pct": 0.0,
-        "short_forecast": "Mostly Sunny",
-        "wind_speed": "5 mph",
-        "wind_direction": "NW"
-      },
-      {
-        "time": "2026-12-06T09:00:00-08:00",
-        "temp_f": 49.0,
-        "pop_pct": 0.0,
-        "short_forecast": "Sunny",
-        "wind_speed": "3 mph",
-        "wind_direction": "N"
-      },
-      {
-        "time": "2026-12-06T10:00:00-08:00",
-        "temp_f": 52.0,
-        "pop_pct": 0.0,
-        "short_forecast": "Sunny",
-        "wind_speed": "5 mph",
-        "wind_direction": "NNE"
-      },
-      {
-        "time": "2026-12-06T11:00:00-08:00",
-        "temp_f": 53.0,
-        "pop_pct": 0.0,
-        "short_forecast": "Sunny",
-        "wind_speed": "6 mph",
-        "wind_direction": "NNE"
-      },
-      {
-        "time": "2026-12-06T12:00:00-08:00",
-        "temp_f": 54.0,
-        "pop_pct": 0.0,
-        "short_forecast": "Sunny",
-        "wind_speed": "6 mph",
-        "wind_direction": "NNE"
-      },
-      {
-        "time": "2026-12-06T13:00:00-08:00",
-        "temp_f": 55.0,
-        "pop_pct": 0.0,
-        "short_forecast": "Sunny",
-        "wind_speed": "7 mph",
-        "wind_direction": "NE"
-      },
       {
         "time": "2026-12-06T14:00:00-08:00",
         "temp_f": 56.0,
@@ -123,90 +51,54 @@
       },
       {
         "time": "2026-12-06T17:00:00-08:00",
-        "temp_f": 53.0,
+        "temp_f": 54.0,
         "pop_pct": 0.0,
         "short_forecast": "Sunny",
-        "wind_speed": "3 mph",
-        "wind_direction": "N"
+        "wind_speed": "5 mph",
+        "wind_direction": "NNE"
       },
       {
         "time": "2026-12-06T18:00:00-08:00",
-        "temp_f": 51.0,
+        "temp_f": 52.0,
         "pop_pct": 0.0,
         "short_forecast": "Clear",
-        "wind_speed": "6 mph",
-        "wind_direction": "NNW"
+        "wind_speed": "5 mph",
+        "wind_direction": "N"
       },
       {
         "time": "2026-12-06T19:00:00-08:00",
-        "temp_f": 48.0,
-        "pop_pct": 0.0,
-        "short_forecast": "Mostly Clear",
-        "wind_speed": "6 mph",
-        "wind_direction": "WNW"
-      },
-      {
-        "time": "2026-12-06T20:00:00-08:00",
-        "temp_f": 46.0,
+        "temp_f": 49.0,
         "pop_pct": 0.0,
         "short_forecast": "Clear",
         "wind_speed": "6 mph",
-        "wind_direction": "W"
+        "wind_direction": "NW"
+      },
+      {
+        "time": "2026-12-06T20:00:00-08:00",
+        "temp_f": 48.0,
+        "pop_pct": 0.0,
+        "short_forecast": "Clear",
+        "wind_speed": "6 mph",
+        "wind_direction": "WNW"
       }
     ],
     "max_pop_pct": 0.0,
     "thunder_possible": false,
     "rain_possible": false,
     "summary": "No meaningful rain/thunder signal in the remaining NWS hourly forecast",
-    "max_sky_cover_pct": 42.0,
+    "max_sky_cover_pct": 5.0,
     "sky_hours": [
       {
-        "time": "2026-12-06T05:00:00-08:00",
-        "sky_cover_pct": 30.0
-      },
-      {
-        "time": "2026-12-06T06:00:00-08:00",
-        "sky_cover_pct": 40.0
-      },
-      {
-        "time": "2026-12-06T07:00:00-08:00",
-        "sky_cover_pct": 42.0
-      },
-      {
-        "time": "2026-12-06T08:00:00-08:00",
-        "sky_cover_pct": 34.0
-      },
-      {
-        "time": "2026-12-06T09:00:00-08:00",
-        "sky_cover_pct": 21.0
-      },
-      {
-        "time": "2026-12-06T10:00:00-08:00",
-        "sky_cover_pct": 19.0
-      },
-      {
-        "time": "2026-12-06T11:00:00-08:00",
-        "sky_cover_pct": 7.0
-      },
-      {
-        "time": "2026-12-06T12:00:00-08:00",
-        "sky_cover_pct": 7.0
-      },
-      {
-        "time": "2026-12-06T13:00:00-08:00",
-        "sky_cover_pct": 6.0
-      },
-      {
         "time": "2026-12-06T14:00:00-08:00",
-        "sky_cover_pct": 2.0
+        "sky_cover_pct": 4.0
       },
       {
         "time": "2026-12-06T15:00:00-08:00",
-        "sky_cover_pct": 2.0
+        "sky_cover_pct": 3.0
       },
       {
         "time": "2026-12-06T16:00:00-08:00",
-        "sky_cover_pct": 4.0
+        "sky_cover_pct": 5.0
       },
       {
         "time": "2026-12-06T17:00:00-08:00",
@@ -214,15 +106,15 @@
       },
       {
         "time": "2026-12-06T18:00:00-08:00",
-        "sky_cover_pct": 5.0
+        "sky_cover_pct": 4.0
       },
       {
         "time": "2026-12-06T19:00:00-08:00",
-        "sky_cover_pct": 8.0
+        "sky_cover_pct": 5.0
       },
       {
         "time": "2026-12-06T20:00:00-08:00",
-        "sky_cover_pct": 5.0
+        "sky_cover_pct": 4.0
       }
     ],
     "office": "VEF",
@@ -232,27 +124,22 @@
   },
   "afd": {
     "available": true,
-    "issued_at": "2026-12-06T11:38:00+00:00",
-    "product_id": "ba3bdd5c-7fad-41fe-9bc3-e61100052387",
-    "text": "\n000\nFXUS65 KVEF 061138\nAFDVEF\n\nArea Forecast Discussion\nNational Weather Service Las Vegas NV\n338 AM PST Sun Dec 6 2026\n\n.KEY MESSAGES...\n\n* Expect generally quiet conditions with temperatures near\n  seasonal normals through the next work week.\n\n&&\n\n.DISCUSSION...Today through Saturday.\n\nDry conditions are expected through the upcoming week, but a series \nof weak shortwaves dropping into the region will bring periods of \ngusty winds, especially Monday and Tuesday. Most areas will see \nnortherly winds 15-25 mph with the higher elevations and north-south \noriented valleys seeing winds 20 to 30 mph with gusts approaching 40 \nmph. Gusty north winds will also occur along the lower Colorado \nRiver Valley south of Hoover Dam, where local gusts will approach 30-\n40 mph. These winds will increase wave heights on Lake Mead, Lake \nMohave, and Lake Havasu to 1.5 to 2 feet, resulting in choppy waves. \nWeak ridging will redevelop Wednesday through Friday with lighter \nwinds areawide. Temperatures will remain close to normal through the \nweek. \n\n&&\n\n.AVIATION...For Harry Reid...For the 12Z Forecast Package...Light\nand somewhat variable winds early this morning will shift to the \nnortheast by mid- to late morning, with speeds expected to remain \naround 6-8KT. After sunset, winds back to the northwest, before \nshifting to the north at the end of the forecast period. Bands of \nclouds are drifting over the Las Vegas Valley this morning, with \nperiods of SCT-BKN ceilings around 6-8kft early before ceilings \nimprove to around 10kft. Gradual further improvement is expected \nthereafter, with mid- and high clouds gradually diminishing \nthrough tonight.\n\n\nFor the rest of southern Nevada, northwest Arizona and southeast\nCalifornia...For the 12Z Forecast Package...Winds across much of\nthe region will remain around 5-10KT through the forecast period,\nvarying somewhat between northwest and northeast through this \nevening. The main exceptions to this will be KIFP and KEED in the \nLower Colorado River Valley, where terrain-enhancement will \nresult in stronger northerly winds to 10-15KT, with gusts to \naround 20-25KT, particularly at KIFP. Bands of mid-level and high\nclouds with bases at or above 10kft are expected, however, this \nmorning, Las Vegas Valley terminals will see a brief period of \nSCT-BKN ceilings around 6-8kft. Clouds gradually diminish through \ntonight.\n\n&&\n\n.SPOTTER INFORMATION STATEMENT...Spotters are encouraged to report\nany significant weather or impacts according to standard operating\nprocedures.\n\n&&\n\n$$\n\nDISCUSSION...Gorelow \nAVIATION...Phillipson\n\nFor more forecast information...see us on our webpage:\nhttps://weather.gov/lasvegas or follow us on Facebook and Twitter\n",
+    "issued_at": "2026-12-06T20:26:00+00:00",
+    "product_id": "09cc7647-6510-46ca-b9e9-0524dfb8582a",
+    "text": "\n000\nFXUS65 KVEF 062026\nAFDVEF\n\nArea Forecast Discussion\nNational Weather Service Las Vegas NV\n1226 PM PST Sun Dec 6 2026\n\n.KEY MESSAGES...\n\n* Expect generally quiet conditions with temperatures near\n  seasonal normals through the next work week.\n\n&&\n\n\n.DISCUSSION...Today through Saturday.\n\nExpect dry northwesterly flow aloft through the remainder of the \nweekend and next week. A shortwave will drop along this flow Monday \ninto Tuesday, which will be mostly dry, but will work to elevate \nwind gusts across the region. Forecast wind gusts Monday night \nthrough Tuesday have trended lower, with widespread gusts between 15 \nand 25 mph expected and instances of gusts between 30 and 35 mph in \nthe higher terrain or along north-south oriented terrain. As such, \nthe strongest winds will be along the Colorado River Valley - \nspecifically near Lake Mohave - where gusts could approach 40 mph at \ntimes. These speeds will increase wave heights on Lake Mohave to \nbetween 2 and 4 feet. Lake Mead and Lake Havasu will also experience \nincreased wave heights to 1.5 to 2 feet, which will result in choppy \nconditions for small craft. Winds will calm once again mid-to-late \nweek. Afternoon high temperatures will hover within a few degrees of \nseasonal normals through the remainder of the forecast period.\n&&\n\n\n.AVIATION...For Harry Reid...For the 18Z Forecast Package... \nNorth to northeast winds are expected through the afternoon but \nspeeds will likely remain at or below 8KT. Light northwest will \ndevelop this evening then continue through the night. Increasing \nnorth winds are expected Monday late-morning into the afternoon \nwith gusts to around 20KT through the period. VFR skies persist. \n\nFor the rest of southern Nevada, northwest Arizona and southeast \nCalifornia...For the 18Z Forecast Package...Gusty north winds are \nexpected in the Colorado River Valley this afternoon with gusts 20-\n25KT after 18Z. Winds will briefly diminish tonight in the Colorado \nRiver Valley, but are expected to increase again Monday morning as \nstronger north gusts 25-30KT develop. For the rest of the region, \nlight winds will favor the north to northeast are expected this \nafternoon and tonight. VFR skies and dry conditions will continue \nthrough the period. \n&&\n\n\n.SPOTTER INFORMATION STATEMENT...Spotters are encouraged to report\nany significant weather or impacts according to standard operating\nprocedures.\n\n&&\n\n$$\n\nDISCUSSION...Soulat\nAVIATION...Nickerson\n\nFor more forecast information...see us on our webpage:\nhttps://weather.gov/lasvegas or follow us on Facebook and Twitter\n",
     "risk": "LOW",
     "high_terms": [],
     "convective_terms": [],
-    "negative_signals": 1,
+    "negative_signals": 0,
     "snippet": "No notable convective wording found in the latest Las Vegas AFD.",
     "source": "NWS Las Vegas Area Forecast Discussion"
   },
   "radar": {
     "available": true,
-    "latest_time_utc": "2026-12-06T12:50:56+00:00",
-    "prior_time_utc": "2026-12-06T12:20:56+00:00",
+    "latest_time_utc": "2026-12-06T22:32:58+00:00",
+    "prior_time_utc": "2026-12-06T22:02:58+00:00",
     "current": {
-      "echo_fraction_by_radius": {
-        "0": 0.0,
-        "10": 0.0,
-        "25": 0.0,
-        "50": 0.0
-      },
+      "echo_fraction_by_radius": {},
       "nearest_echo_miles": null
     },
     "prior": {
@@ -270,27 +157,181 @@
     "image_url": "https://mapservices.weather.noaa.gov/eventdriven/rest/services/radar/radar_base_reflectivity_time/ImageServer/exportImage?bbox=-115.8522%2C35.3801%2C-114.4522%2C36.7801&bboxSR=4326&imageSR=4326&size=720%2C520&format=png32&transparent=true&f=image",
     "source": "NWS MRMS base reflectivity image service"
   },
-  "model_available": false,
-  "markets": [],
+  "model_available": true,
+  "markets": [
+    {
+      "ticker": "KXHIGHTLV-26DEC06-B58.5",
+      "event_ticker": "KXHIGHTLV-26DEC06",
+      "title": "Will the maximum temperature be 58-59\u00b0 on Dec 6, 2026?",
+      "subtitle": "58\u00b0 to 59\u00b0",
+      "strike_type": "between",
+      "floor_strike": 58.0,
+      "cap_strike": 59.0,
+      "yes_bid": 0.01,
+      "yes_ask": 0.02,
+      "last_price": 0.02,
+      "market_mid": 0.015,
+      "close_time": "2026-12-07T09:00:00Z",
+      "occurrence_datetime": "2026-12-07T15:00:00Z",
+      "updated_time": "2026-12-05T15:00:01.633151Z",
+      "model_probability": 0.6675621222296844,
+      "edge_vs_ask": 0.6475621222296843,
+      "difference": 0.6525621222296843
+    },
+    {
+      "ticker": "KXHIGHTLV-26DEC06-B56.5",
+      "event_ticker": "KXHIGHTLV-26DEC06",
+      "title": "Will the maximum temperature be 56-57\u00b0 on Dec 6, 2026?",
+      "subtitle": "56\u00b0 to 57\u00b0",
+      "strike_type": "between",
+      "floor_strike": 56.0,
+      "cap_strike": 57.0,
+      "yes_bid": 0.99,
+      "yes_ask": 1.0,
+      "last_price": 0.99,
+      "market_mid": 0.995,
+      "close_time": "2026-12-07T09:00:00Z",
+      "occurrence_datetime": "2026-12-07T15:00:00Z",
+      "updated_time": "2026-12-05T15:00:01.633151Z",
+      "model_probability": 0.2780389523169913,
+      "edge_vs_ask": -0.7219610476830087,
+      "difference": -0.7169610476830087
+    },
+    {
+      "ticker": "KXHIGHTLV-26DEC06-B60.5",
+      "event_ticker": "KXHIGHTLV-26DEC06",
+      "title": "Will the maximum temperature be 60-61\u00b0 on Dec 6, 2026?",
+      "subtitle": "60\u00b0 to 61\u00b0",
+      "strike_type": "between",
+      "floor_strike": 60.0,
+      "cap_strike": 61.0,
+      "yes_bid": 0.0,
+      "yes_ask": 0.01,
+      "last_price": 0.01,
+      "market_mid": 0.005,
+      "close_time": "2026-12-07T09:00:00Z",
+      "occurrence_datetime": "2026-12-07T15:00:00Z",
+      "updated_time": "2026-12-05T15:00:01.633151Z",
+      "model_probability": 0.03626595030221625,
+      "edge_vs_ask": 0.02626595030221625,
+      "difference": 0.03126595030221625
+    },
+    {
+      "ticker": "KXHIGHTLV-26DEC06-T61",
+      "event_ticker": "KXHIGHTLV-26DEC06",
+      "title": "Will the maximum temperature be >61\u00b0 on Dec 6, 2026?",
+      "subtitle": "62\u00b0 or above",
+      "strike_type": "greater",
+      "floor_strike": 61.0,
+      "cap_strike": null,
+      "yes_bid": 0.0,
+      "yes_ask": 0.01,
+      "last_price": 0.01,
+      "market_mid": 0.005,
+      "close_time": "2026-12-07T09:00:00Z",
+      "occurrence_datetime": "2026-12-07T15:00:00Z",
+      "updated_time": "2026-12-05T15:00:01.633151Z",
+      "model_probability": 0.018132975151108125,
+      "edge_vs_ask": 0.008132975151108125,
+      "difference": 0.013132975151108124
+    },
+    {
+      "ticker": "KXHIGHTLV-26DEC06-B54.5",
+      "event_ticker": "KXHIGHTLV-26DEC06",
+      "title": "Will the maximum temperature be 54-55\u00b0 on Dec 6, 2026?",
+      "subtitle": "54\u00b0 to 55\u00b0",
+      "strike_type": "between",
+      "floor_strike": 54.0,
+      "cap_strike": 55.0,
+      "yes_bid": 0.0,
+      "yes_ask": 0.01,
+      "last_price": 0.01,
+      "market_mid": 0.005,
+      "close_time": "2026-12-07T09:00:00Z",
+      "occurrence_datetime": "2026-12-07T15:00:00Z",
+      "updated_time": "2026-12-05T15:00:01.633151Z",
+      "model_probability": 0,
+      "edge_vs_ask": -0.01,
+      "difference": -0.005
+    },
+    {
+      "ticker": "KXHIGHTLV-26DEC06-T54",
+      "event_ticker": "KXHIGHTLV-26DEC06",
+      "title": "Will the maximum temperature be <54\u00b0 on Dec 6, 2026?",
+      "subtitle": "53\u00b0 or below",
+      "strike_type": "less",
+      "floor_strike": null,
+      "cap_strike": 54.0,
+      "yes_bid": 0.0,
+      "yes_ask": 0.01,
+      "last_price": 0.01,
+      "market_mid": 0.005,
+      "close_time": "2026-12-07T09:00:00Z",
+      "occurrence_datetime": "2026-12-07T15:00:00Z",
+      "updated_time": "2026-12-05T15:00:01.633151Z",
+      "model_probability": 0,
+      "edge_vs_ask": -0.01,
+      "difference": -0.005
+    }
+  ],
+  "model_method": "nws_anchored",
+  "model_bundle": "h14.joblib",
+  "observed_floor_f": 56.0,
+  "model_predicted_high_f": 57.684016716453016,
+  "model_correction_f": 1.6840167164530158,
+  "likely_low_f": 57,
+  "likely_high_f": 59,
+  "confidence": "HIGH",
+  "model_mae_f": 0.6977868396413381,
+  "distribution": {
+    "56": 0.018132975151108125,
+    "57": 0.25990597716588315,
+    "58": 0.5688381464069846,
+    "59": 0.09872397582269979,
+    "60": 0.018132975151108125,
+    "61": 0.018132975151108125,
+    "62": 0.018132975151108125
+  },
+  "bucket_probability_total": 1.0,
+  "largest_model_ask_gap": {
+    "ticker": "KXHIGHTLV-26DEC06-B58.5",
+    "event_ticker": "KXHIGHTLV-26DEC06",
+    "title": "Will the maximum temperature be 58-59\u00b0 on Dec 6, 2026?",
+    "subtitle": "58\u00b0 to 59\u00b0",
+    "strike_type": "between",
+    "floor_strike": 58.0,
+    "cap_strike": 59.0,
+    "yes_bid": 0.01,
+    "yes_ask": 0.02,
+    "last_price": 0.02,
+    "market_mid": 0.015,
+    "close_time": "2026-12-07T09:00:00Z",
+    "occurrence_datetime": "2026-12-07T15:00:00Z",
+    "updated_time": "2026-12-05T15:00:01.633151Z",
+    "model_probability": 0.6675621222296844,
+    "edge_vs_ask": 0.6475621222296843,
+    "difference": 0.6525621222296843
+  },
+  "research_status": "LARGE MODEL/MARKET GAP",
   "satellite": {
     "available": true,
     "risk": "LOW",
     "summary": "Observed KLAS sky cover suggests limited cloud shading",
-    "latest_cloud_fraction": 0.0,
+    "latest_cloud_fraction": 0.25,
     "mean_cloud_fraction_2h": 0.25,
-    "cloud_fraction_trend_2h": -0.25,
-    "latest_cloud_fraction_below_20000": 0.0,
-    "geocolor_image_url": "https://cdn.star.nesdis.noaa.gov/WFO/vef/GEOCOLOR/20263401250_GOES18-ABI-vef-GEOCOLOR-600x600.jpg",
-    "geocolor_time_utc": "2026-12-06T12:50:00+00:00",
-    "infrared_image_url": "https://cdn.star.nesdis.noaa.gov/WFO/vef/13/20263401300_GOES18-ABI-vef-13-600x600.jpg",
-    "infrared_time_utc": "2026-12-06T13:00:00+00:00",
+    "cloud_fraction_trend_2h": 0.0,
+    "latest_cloud_fraction_below_20000": 0.25,
+    "geocolor_image_url": "https://cdn.star.nesdis.noaa.gov/WFO/vef/GEOCOLOR/20263402220_GOES18-ABI-vef-GEOCOLOR-600x600.jpg",
+    "geocolor_time_utc": "2026-12-06T22:20:00+00:00",
+    "infrared_image_url": "https://cdn.star.nesdis.noaa.gov/WFO/vef/13/20263402220_GOES18-ABI-vef-13-600x600.jpg",
+    "infrared_time_utc": "2026-12-06T22:20:00+00:00",
     "errors": [],
     "image_note": "GOES images are a visual cross-check in this version. The shading label uses KLAS-observed sky cover and does not alter the validated temperature prediction.",
     "source": "NOAA/NESDIS/STAR GOES imagery + KLAS METAR sky cover"
   },
   "wethr": {
     "available": false,
-    "collected_at_local": "2026-12-06T05:15:58.150073-08:00",
+    "collected_at_local": "2026-12-06T14:42:32.839232-08:00",
     "models": {
       "HRRR": {
         "available": false,
@@ -330,7 +371,7 @@
     },
     "source": "Wethr.net Forecasts API v2",
     "research_only": true,
-    "observed_floor_f": 49.0
+    "observed_floor_f": 56.0
   },
   "wethr_observed_high": {
     "available": false,
@@ -338,11 +379,10 @@
     "omo_informed": false,
     "error": "401 Client Error: Unauthorized for url: https://wethr.net/api/v2/observations.php?station_code=KLAS&mode=wethr_high&logic=nws"
   },
-  "research_status": "WAITING FOR 8:00 AM MODEL",
   "historical_analogs": {
     "available": false
   },
-  "next_update_local": "2026-12-06T06:05:00-08:00",
+  "next_update_local": "2026-12-06T14:50:00-08:00",
   "model_accuracy": {
     "7_day": [
       {
@@ -497,19 +537,19 @@
   "progression": [
     {
       "checkpoint_hour": null,
-      "latest_precise_temp_f": 42.980000000000004,
-      "latest_temp_f": 43.0,
+      "latest_precise_temp_f": 42.08,
+      "latest_temp_f": 42.0,
       "six_hour_max_f": null,
       "model_predicted_high_f": null,
       "nws_am_forecast_high_f": 56.0,
       "weather_risk": "LOW"
     },
     {
-      "checkpoint_hour": null,
-      "latest_precise_temp_f": 42.08,
-      "latest_temp_f": 42.0,
-      "six_hour_max_f": null,
-      "model_predicted_high_f": null,
+      "checkpoint_hour": 14.0,
+      "latest_precise_temp_f": 55.94,
+      "latest_temp_f": 56.0,
+      "six_hour_max_f": 50.0,
+      "model_predicted_high_f": 57.684016716453016,
       "nws_am_forecast_high_f": 56.0,
       "weather_risk": "LOW"
     }
