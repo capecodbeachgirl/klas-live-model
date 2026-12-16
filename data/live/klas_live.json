@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "updated_at_local": "2026-12-16T14:58:37.334283-08:00",
+  "updated_at_local": "2026-12-16T14:59:39.516470-08:00",
   "latest_metar_time": "2026-12-16T13:56:00-08:00",
   "latest_temp_f": 58.0,
   "latest_precise_temp_f": 57.92,
@@ -136,8 +136,8 @@
   },
   "radar": {
     "available": true,
-    "latest_time_utc": "2026-12-16T22:42:58+00:00",
-    "prior_time_utc": "2026-12-16T22:12:58+00:00",
+    "latest_time_utc": "2026-12-16T22:33:47+00:00",
+    "prior_time_utc": "2026-12-16T22:03:47+00:00",
     "current": {
       "echo_fraction_by_radius": {
         "0": 0.0,
@@ -172,16 +172,16 @@
       "strike_type": "between",
       "floor_strike": 58.0,
       "cap_strike": 59.0,
-      "yes_bid": 0.88,
-      "yes_ask": 0.94,
-      "last_price": 0.95,
-      "market_mid": 0.9099999999999999,
+      "yes_bid": 0.85,
+      "yes_ask": 0.92,
+      "last_price": 0.86,
+      "market_mid": 0.885,
       "close_time": "2026-12-17T07:59:00Z",
       "occurrence_datetime": "2026-12-17T15:00:00Z",
       "updated_time": "2026-12-15T15:00:02.525576Z",
       "model_probability": 0.734610123119015,
-      "edge_vs_ask": -0.20538987688098498,
-      "difference": -0.17538987688098495
+      "edge_vs_ask": -0.18538987688098507,
+      "difference": -0.15038987688098504
     },
     {
       "ticker": "KXHIGHTLV-26DEC16-B60.5",
@@ -191,16 +191,16 @@
       "strike_type": "between",
       "floor_strike": 60.0,
       "cap_strike": 61.0,
-      "yes_bid": 0.06,
-      "yes_ask": 0.12,
+      "yes_bid": 0.09,
+      "yes_ask": 0.15,
       "last_price": 0.15,
-      "market_mid": 0.09,
+      "market_mid": 0.12,
       "close_time": "2026-12-17T07:59:00Z",
       "occurrence_datetime": "2026-12-17T15:00:00Z",
       "updated_time": "2026-12-15T15:00:02.525576Z",
       "model_probability": 0.22845417236662105,
-      "edge_vs_ask": 0.10845417236662105,
-      "difference": 0.13845417236662105
+      "edge_vs_ask": 0.07845417236662106,
+      "difference": 0.10845417236662105
     },
     {
       "ticker": "KXHIGHTLV-26DEC16-B62.5",
@@ -305,18 +305,18 @@
     "strike_type": "between",
     "floor_strike": 60.0,
     "cap_strike": 61.0,
-    "yes_bid": 0.06,
-    "yes_ask": 0.12,
+    "yes_bid": 0.09,
+    "yes_ask": 0.15,
     "last_price": 0.15,
-    "market_mid": 0.09,
+    "market_mid": 0.12,
     "close_time": "2026-12-17T07:59:00Z",
     "occurrence_datetime": "2026-12-17T15:00:00Z",
     "updated_time": "2026-12-15T15:00:02.525576Z",
     "model_probability": 0.22845417236662105,
-    "edge_vs_ask": 0.10845417236662105,
-    "difference": 0.13845417236662105
+    "edge_vs_ask": 0.07845417236662106,
+    "difference": 0.10845417236662105
   },
-  "research_status": "LARGE MODEL/MARKET GAP",
+  "research_status": "WATCH",
   "satellite": {
     "available": true,
     "risk": "HIGH",
@@ -335,7 +335,7 @@
   },
   "wethr": {
     "available": false,
-    "collected_at_local": "2026-12-16T14:58:07.156544-08:00",
+    "collected_at_local": "2026-12-16T14:59:31.255952-08:00",
     "models": {
       "HRRR": {
         "available": false,
