@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "updated_at_local": "2026-12-18T15:49:31.582115-08:00",
+  "updated_at_local": "2026-12-18T15:50:47.631218-08:00",
   "latest_metar_time": "2026-12-18T14:56:00-08:00",
   "latest_temp_f": 62.0,
   "latest_precise_temp_f": 62.059999999999995,
@@ -198,16 +198,16 @@
       "strike_type": "between",
       "floor_strike": 61.0,
       "cap_strike": 62.0,
-      "yes_bid": 0.06,
+      "yes_bid": 0.07,
       "yes_ask": 0.11,
       "last_price": 0.11,
-      "market_mid": 0.08499999999999999,
+      "market_mid": 0.09,
       "close_time": "2026-12-19T07:59:00Z",
       "occurrence_datetime": "2026-12-19T15:00:00Z",
       "updated_time": "2026-12-17T15:00:01.212912Z",
       "model_probability": 0.018218623481781375,
       "edge_vs_ask": -0.09178137651821863,
-      "difference": -0.06678137651821861
+      "difference": -0.07178137651821861
     },
     {
       "ticker": "KXHIGHTLV-26DEC18-B67.5",
@@ -313,8 +313,8 @@
     "mean_cloud_fraction_2h": 0.25,
     "cloud_fraction_trend_2h": 0.0,
     "latest_cloud_fraction_below_20000": 0.0,
-    "geocolor_image_url": "https://cdn.star.nesdis.noaa.gov/WFO/vef/GEOCOLOR/20263522320_GOES18-ABI-vef-GEOCOLOR-600x600.jpg",
-    "geocolor_time_utc": "2026-12-18T23:20:00+00:00",
+    "geocolor_image_url": "https://cdn.star.nesdis.noaa.gov/WFO/vef/GEOCOLOR/20263522330_GOES18-ABI-vef-GEOCOLOR-600x600.jpg",
+    "geocolor_time_utc": "2026-12-18T23:30:00+00:00",
     "infrared_image_url": "https://cdn.star.nesdis.noaa.gov/WFO/vef/13/20263522330_GOES18-ABI-vef-13-600x600.jpg",
     "infrared_time_utc": "2026-12-18T23:30:00+00:00",
     "errors": [],
@@ -323,7 +323,7 @@
   },
   "wethr": {
     "available": false,
-    "collected_at_local": "2026-12-18T15:49:11.670431-08:00",
+    "collected_at_local": "2026-12-18T15:50:21.828762-08:00",
     "models": {
       "HRRR": {
         "available": false,
@@ -374,7 +374,7 @@
   "historical_analogs": {
     "available": false
   },
-  "next_update_local": "2026-12-18T15:50:00-08:00",
+  "next_update_local": "2026-12-18T16:05:00-08:00",
   "model_accuracy": {
     "7_day": [
       {
