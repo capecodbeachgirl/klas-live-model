@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "updated_at_local": "2026-12-19T14:33:10.488315-08:00",
+  "updated_at_local": "2026-12-19T14:34:25.230082-08:00",
   "latest_metar_time": "2026-12-19T13:56:00-08:00",
   "latest_temp_f": 63.0,
   "latest_precise_temp_f": 62.959999999999994,
@@ -331,7 +331,7 @@
   },
   "wethr": {
     "available": false,
-    "collected_at_local": "2026-12-19T14:32:42.493658-08:00",
+    "collected_at_local": "2026-12-19T14:34:09.963708-08:00",
     "models": {
       "HRRR": {
         "available": false,
