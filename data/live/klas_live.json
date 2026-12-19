@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "updated_at_local": "2026-12-19T11:42:47.118515-08:00",
+  "updated_at_local": "2026-12-19T11:44:04.804646-08:00",
   "latest_metar_time": "2026-12-19T10:56:00-08:00",
   "latest_temp_f": 58.0,
   "latest_precise_temp_f": 57.92,
@@ -172,8 +172,8 @@
   },
   "radar": {
     "available": true,
-    "latest_time_utc": "2026-12-19T19:24:58+00:00",
-    "prior_time_utc": "2026-12-19T18:54:58+00:00",
+    "latest_time_utc": "2026-12-19T19:37:47+00:00",
+    "prior_time_utc": "2026-12-19T19:07:47+00:00",
     "current": {
       "echo_fraction_by_radius": {
         "0": 0.0,
@@ -367,8 +367,8 @@
     "mean_cloud_fraction_2h": 0.4166666666666667,
     "cloud_fraction_trend_2h": 0.25,
     "latest_cloud_fraction_below_20000": 0.0,
-    "geocolor_image_url": "https://cdn.star.nesdis.noaa.gov/WFO/vef/GEOCOLOR/20263531910_GOES18-ABI-vef-GEOCOLOR-600x600.jpg",
-    "geocolor_time_utc": "2026-12-19T19:10:00+00:00",
+    "geocolor_image_url": "https://cdn.star.nesdis.noaa.gov/WFO/vef/GEOCOLOR/20263531920_GOES18-ABI-vef-GEOCOLOR-600x600.jpg",
+    "geocolor_time_utc": "2026-12-19T19:20:00+00:00",
     "infrared_image_url": "https://cdn.star.nesdis.noaa.gov/WFO/vef/13/20263531920_GOES18-ABI-vef-13-600x600.jpg",
     "infrared_time_utc": "2026-12-19T19:20:00+00:00",
     "errors": [],
@@ -377,37 +377,37 @@
   },
   "wethr": {
     "available": false,
-    "collected_at_local": "2026-12-19T11:39:00.927877-08:00",
+    "collected_at_local": "2026-12-19T11:43:45.095932-08:00",
     "models": {
       "HRRR": {
         "available": false,
         "model": "HRRR",
-        "error": "HTTPSConnectionPool(host='wethr.net', port=443): Max retries exceeded with url: /api/v2/forecasts.php?location_name=KLAS&model=HRRR&run=latest (Caused by ConnectTimeoutError(<HTTPSConnection(host='wethr.net', port=443) at 0x7f934a7c4690>, 'Connection to wethr.net timed out. (connect timeout=30)'))"
+        "error": "401 Client Error: Unauthorized for url: https://wethr.net/api/v2/forecasts.php?location_name=KLAS&model=HRRR&run=latest"
       },
       "HRRR-EXT": {
         "available": false,
         "model": "HRRR-EXT",
-        "error": "HTTPSConnectionPool(host='wethr.net', port=443): Max retries exceeded with url: /api/v2/forecasts.php?location_name=KLAS&model=HRRR-EXT&run=latest (Caused by ConnectTimeoutError(<HTTPSConnection(host='wethr.net', port=443) at 0x7f934a7c5590>, 'Connection to wethr.net timed out. (connect timeout=30)'))"
+        "error": "401 Client Error: Unauthorized for url: https://wethr.net/api/v2/forecasts.php?location_name=KLAS&model=HRRR-EXT&run=latest"
       },
       "NBM": {
         "available": false,
         "model": "NBM",
-        "error": "HTTPSConnectionPool(host='wethr.net', port=443): Max retries exceeded with url: /api/v2/forecasts.php?location_name=KLAS&model=NBM&run=latest (Caused by ConnectTimeoutError(<HTTPSConnection(host='wethr.net', port=443) at 0x7f934a7c42d0>, 'Connection to wethr.net timed out. (connect timeout=30)'))"
+        "error": "401 Client Error: Unauthorized for url: https://wethr.net/api/v2/forecasts.php?location_name=KLAS&model=NBM&run=latest"
       },
       "RAP": {
         "available": false,
         "model": "RAP",
-        "error": "HTTPSConnectionPool(host='wethr.net', port=443): Max retries exceeded with url: /api/v2/forecasts.php?location_name=KLAS&model=RAP&run=latest (Caused by ConnectTimeoutError(<HTTPSConnection(host='wethr.net', port=443) at 0x7f934a7c56d0>, 'Connection to wethr.net timed out. (connect timeout=30)'))"
+        "error": "401 Client Error: Unauthorized for url: https://wethr.net/api/v2/forecasts.php?location_name=KLAS&model=RAP&run=latest"
       },
       "GFS-MOS": {
         "available": false,
         "model": "GFS-MOS",
-        "error": "HTTPSConnectionPool(host='wethr.net', port=443): Max retries exceeded with url: /api/v2/forecasts.php?location_name=KLAS&model=GFS-MOS&run=latest (Caused by ConnectTimeoutError(<HTTPSConnection(host='wethr.net', port=443) at 0x7f934a7c5450>, 'Connection to wethr.net timed out. (connect timeout=30)'))"
+        "error": "401 Client Error: Unauthorized for url: https://wethr.net/api/v2/forecasts.php?location_name=KLAS&model=GFS-MOS&run=latest"
       },
       "LAV-MOS": {
         "available": false,
         "model": "LAV-MOS",
-        "error": "HTTPSConnectionPool(host='wethr.net', port=443): Max retries exceeded with url: /api/v2/forecasts.php?location_name=KLAS&model=LAV-MOS&run=latest (Caused by ConnectTimeoutError(<HTTPSConnection(host='wethr.net', port=443) at 0x7f934a7c60d0>, 'Connection to wethr.net timed out. (connect timeout=30)'))"
+        "error": "401 Client Error: Unauthorized for url: https://wethr.net/api/v2/forecasts.php?location_name=KLAS&model=LAV-MOS&run=latest"
       }
     },
     "consensus": {
@@ -423,7 +423,7 @@
     "available": false,
     "wethr_high_f": null,
     "omo_informed": false,
-    "error": "HTTPSConnectionPool(host='wethr.net', port=443): Max retries exceeded with url: /api/v2/observations.php?station_code=KLAS&mode=wethr_high&logic=nws (Caused by ConnectTimeoutError(<HTTPSConnection(host='wethr.net', port=443) at 0x7f934a7c5310>, 'Connection to wethr.net timed out. (connect timeout=30)'))"
+    "error": "401 Client Error: Unauthorized for url: https://wethr.net/api/v2/observations.php?station_code=KLAS&mode=wethr_high&logic=nws"
   },
   "historical_analogs": {
     "available": false
