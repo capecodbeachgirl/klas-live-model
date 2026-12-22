@@ -1,6 +1,6 @@
 {
   "date": "2026-12-22",
-  "updated_at_local": "2026-12-22T13:20:18.639631-08:00",
+  "updated_at_local": "2026-12-22T13:24:32.127907-08:00",
   "latest_metar_time": "2026-12-22T12:56:00-08:00",
   "latest_temp_f": 49.0,
   "latest_precise_temp_f": 48.92,
@@ -148,8 +148,8 @@
   },
   "radar": {
     "available": true,
-    "latest_time_utc": "2026-12-22T20:58:55+00:00",
-    "prior_time_utc": "2026-12-22T20:28:55+00:00",
+    "latest_time_utc": "2026-12-22T21:18:13+00:00",
+    "prior_time_utc": "2026-12-22T20:48:13+00:00",
     "current": {
       "echo_fraction_by_radius": {
         "0": 0.0,
@@ -184,16 +184,16 @@
       "strike_type": "between",
       "floor_strike": 50.0,
       "cap_strike": 51.0,
-      "yes_bid": 0.91,
-      "yes_ask": 0.95,
-      "last_price": 0.95,
-      "market_mid": 0.9299999999999999,
+      "yes_bid": 0.94,
+      "yes_ask": 0.97,
+      "last_price": 0.94,
+      "market_mid": 0.955,
       "close_time": "2026-12-23T07:59:00Z",
       "occurrence_datetime": "2026-12-23T15:00:00Z",
       "updated_time": "2026-12-21T15:00:01.692182Z",
       "model_probability": 0.685222001325381,
-      "edge_vs_ask": -0.26477799867461893,
-      "difference": -0.2447779986746189
+      "edge_vs_ask": -0.28477799867461895,
+      "difference": -0.26977799867461894
     },
     {
       "ticker": "KXHIGHTLV-26DEC22-B52.5",
@@ -203,16 +203,16 @@
       "strike_type": "between",
       "floor_strike": 52.0,
       "cap_strike": 53.0,
-      "yes_bid": 0.06,
-      "yes_ask": 0.07,
-      "last_price": 0.07,
-      "market_mid": 0.065,
+      "yes_bid": 0.03,
+      "yes_ask": 0.04,
+      "last_price": 0.03,
+      "market_mid": 0.035,
       "close_time": "2026-12-23T07:59:00Z",
       "occurrence_datetime": "2026-12-23T15:00:00Z",
       "updated_time": "2026-12-21T15:00:01.692182Z",
       "model_probability": 0.23459244532803183,
-      "edge_vs_ask": 0.16459244532803183,
-      "difference": 0.16959244532803183
+      "edge_vs_ask": 0.19459244532803183,
+      "difference": 0.19959244532803183
     },
     {
       "ticker": "KXHIGHTLV-26DEC22-B54.5",
@@ -318,16 +318,16 @@
     "strike_type": "between",
     "floor_strike": 52.0,
     "cap_strike": 53.0,
-    "yes_bid": 0.06,
-    "yes_ask": 0.07,
-    "last_price": 0.07,
-    "market_mid": 0.065,
+    "yes_bid": 0.03,
+    "yes_ask": 0.04,
+    "last_price": 0.03,
+    "market_mid": 0.035,
     "close_time": "2026-12-23T07:59:00Z",
     "occurrence_datetime": "2026-12-23T15:00:00Z",
     "updated_time": "2026-12-21T15:00:01.692182Z",
     "model_probability": 0.23459244532803183,
-    "edge_vs_ask": 0.16459244532803183,
-    "difference": 0.16959244532803183
+    "edge_vs_ask": 0.19459244532803183,
+    "difference": 0.19959244532803183
   },
   "research_status": "WEATHER RISK \u2014 WAIT",
   "satellite": {
@@ -340,8 +340,8 @@
     "latest_cloud_fraction_below_20000": 0.25,
     "geocolor_image_url": null,
     "geocolor_time_utc": null,
-    "infrared_image_url": "https://cdn.star.nesdis.noaa.gov/WFO/vef/13/20263562040_GOES18-ABI-vef-13-600x600.jpg",
-    "infrared_time_utc": "2026-12-22T20:40:00+00:00",
+    "infrared_image_url": "https://cdn.star.nesdis.noaa.gov/WFO/vef/13/20263562100_GOES18-ABI-vef-13-600x600.jpg",
+    "infrared_time_utc": "2026-12-22T21:00:00+00:00",
     "errors": [
       "GeoColor: HTTPSConnectionPool(host='www.star.nesdis.noaa.gov', port=443): Read timed out. (read timeout=30)"
     ],
@@ -350,7 +350,7 @@
   },
   "wethr": {
     "available": false,
-    "collected_at_local": "2026-12-22T13:19:18.267650-08:00",
+    "collected_at_local": "2026-12-22T13:23:27.120117-08:00",
     "models": {
       "HRRR": {
         "available": false,
@@ -401,7 +401,7 @@
   "historical_analogs": {
     "available": false
   },
-  "next_update_local": "2026-12-22T13:20:00-08:00",
+  "next_update_local": "2026-12-22T13:35:00-08:00",
   "model_accuracy": {
     "7_day": [
       {
