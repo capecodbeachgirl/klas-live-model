@@ -1,58 +1,41 @@
 {
   "date": "2026-12-22",
-  "updated_at_local": "2026-12-22T11:12:18.998091-08:00",
-  "latest_metar_time": "2026-12-22T10:56:00-08:00",
-  "latest_temp_f": 48.0,
-  "latest_precise_temp_f": 48.02,
-  "latest_dewpoint_f": 12.0,
-  "raw_metar_peak_f": 48.92,
+  "updated_at_local": "2026-12-22T13:20:18.639631-08:00",
+  "latest_metar_time": "2026-12-22T12:56:00-08:00",
+  "latest_temp_f": 49.0,
+  "latest_precise_temp_f": 48.92,
+  "latest_dewpoint_f": 10.0,
+  "raw_metar_peak_f": 49.0,
   "precise_metar_peak_f": 48.92,
   "six_hour_max_f": 48,
   "six_hour_max_report_time": "2026-12-22T09:56:00-08:00",
   "nws_am_forecast_high_f": 51.0,
   "nws_am_issued_at": "2026-12-22T04:42:00-08:00",
-  "checkpoint_hour": 11,
+  "checkpoint_hour": 13,
   "weather_risk": "HIGH",
   "weather_reasons": [
-    "Strong gusts up to 31 kt",
-    "Las Vegas NWS discussion contains a convective/monsoon signal"
+    "Strong gusts up to 31 kt"
   ],
   "weather_risk_components": {
     "observed_risk": "HIGH",
     "forecast_risk": "LOW",
-    "afd_risk": "MEDIUM",
+    "afd_risk": "LOW",
     "radar_risk": "LOW"
   },
   "nws_live_forecast": {
     "available": true,
     "hours": [
       {
-        "time": "2026-12-22T11:00:00-08:00",
-        "temp_f": 50.0,
-        "pop_pct": 0.0,
-        "short_forecast": "Patchy Blowing Dust",
-        "wind_speed": "23 mph",
-        "wind_direction": "NNW"
-      },
-      {
-        "time": "2026-12-22T12:00:00-08:00",
-        "temp_f": 51.0,
-        "pop_pct": 0.0,
-        "short_forecast": "Sunny",
-        "wind_speed": "23 mph",
-        "wind_direction": "NNW"
-      },
-      {
         "time": "2026-12-22T13:00:00-08:00",
         "temp_f": 51.0,
         "pop_pct": 0.0,
         "short_forecast": "Sunny",
-        "wind_speed": "23 mph",
+        "wind_speed": "22 mph",
         "wind_direction": "NNW"
       },
       {
         "time": "2026-12-22T14:00:00-08:00",
-        "temp_f": 52.0,
+        "temp_f": 51.0,
         "pop_pct": 0.0,
         "short_forecast": "Sunny",
         "wind_speed": "22 mph",
@@ -63,7 +46,7 @@
         "temp_f": 53.0,
         "pop_pct": 0.0,
         "short_forecast": "Sunny",
-        "wind_speed": "21 mph",
+        "wind_speed": "20 mph",
         "wind_direction": "NNW"
       },
       {
@@ -88,14 +71,14 @@
         "pop_pct": 0.0,
         "short_forecast": "Clear",
         "wind_speed": "14 mph",
-        "wind_direction": "NNW"
+        "wind_direction": "N"
       },
       {
         "time": "2026-12-22T19:00:00-08:00",
         "temp_f": 45.0,
         "pop_pct": 0.0,
         "short_forecast": "Clear",
-        "wind_speed": "13 mph",
+        "wind_speed": "14 mph",
         "wind_direction": "NNW"
       },
       {
@@ -103,8 +86,8 @@
         "temp_f": 43.0,
         "pop_pct": 0.0,
         "short_forecast": "Clear",
-        "wind_speed": "14 mph",
-        "wind_direction": "NW"
+        "wind_speed": "15 mph",
+        "wind_direction": "NNW"
       }
     ],
     "max_pop_pct": 0.0,
@@ -113,14 +96,6 @@
     "summary": "No meaningful rain/thunder signal in the remaining NWS hourly forecast",
     "max_sky_cover_pct": 5.0,
     "sky_hours": [
-      {
-        "time": "2026-12-22T11:00:00-08:00",
-        "sky_cover_pct": 1.0
-      },
-      {
-        "time": "2026-12-22T12:00:00-08:00",
-        "sky_cover_pct": 1.0
-      },
       {
         "time": "2026-12-22T13:00:00-08:00",
         "sky_cover_pct": 2.0
@@ -147,11 +122,11 @@
       },
       {
         "time": "2026-12-22T19:00:00-08:00",
-        "sky_cover_pct": 4.0
+        "sky_cover_pct": 5.0
       },
       {
         "time": "2026-12-22T20:00:00-08:00",
-        "sky_cover_pct": 4.0
+        "sky_cover_pct": 3.0
       }
     ],
     "office": "VEF",
@@ -161,23 +136,20 @@
   },
   "afd": {
     "available": true,
-    "issued_at": "2026-12-22T12:04:00+00:00",
-    "product_id": "b32050c8-fafe-4572-a176-11e8e024e135",
-    "text": "\n000\nFXUS65 KVEF 221204\nAFDVEF\n\nArea Forecast Discussion\nNational Weather Service Las Vegas NV\n404 AM PST Tue Dec 22 2026\n\n.KEY MESSAGES...\n\n* Gusty northwest winds will persist through today along with much \n  cooler temperatures.\n \n* Temperatures fall to the lowest values of the season so far,\n  including freezing temperatures in desert valleys.\n\n&&\n\n.DISCUSSION...Through Monday.\n\nThe trough and associated cold front have pushed through the region, \nleaving just a few trailing light showers mainly south of Interstate \n15. These showers will continue to dissipate overnight, with partly \ncloudy skies expected today. Gusty southwest winds are also \ndiminishing across the area; although a few locations in the Morongo \nValley continue to gust over 40 mph, those winds will taper off \nearly this morning. Northwest winds are expected to increase later \nthis morning as surface high pressure over the Pacific Northwest \ntightens the pressure gradient over the Great Basin. Most areas will \nsee wind gusts of 25 to 35 mph, with gusts of 35 to 45 mph expected \nacross Esmeralda, Nye, and Clark counties. A Wind Advisory has been \nissued for these areas from 7 AM until 7 PM this evening.\n\nHigh temperatures today will be about 10 to 15 degrees cooler than \nMonday, leading to rather cold wind chills through Wednesday \nmorningespecially in areas like the Owens Valley, southern Great \nBasin, and Spring Mountains, where it may feel like the single \ndigits and teens. Colder temperatures are expected Wednesday and \nThursday, with highs generally 10 to 15 degrees below normal. The \nbiggest concern will be overnight lows, with many areas seeing below-\nfreezing temperatures Wednesday morning, becoming more widespread by \nThursday morning. This includes the Las Vegas Valley, where lows \ncould reach the low to mid-20s in the suburbs and low to mid-30s in \ntown. Even places like Needles and Laughlin/Bullhead City could see \nlows in the mid-30s. Make plans to limit outdoor exposure and \nprotect pipes, plants, and pets. Meanwhile, exceptionally cold \ntemperatures in the low 20s are expected in central Mohave County, \nand a Freeze Warning is in effect for that area Wednesday and \nThursday mornings. Temperatures will rebound a few degrees by \nChristmas as weak high pressure returns, though conditions will \nremain cold going into the weekend.\n\n&&\n\n.AVIATION...For Harry Reid...For the 12Z Forecast \nPackage...Mostly clear skies are expected through the TAF period. \nBreezy north winds turn more northwest into the mid to late morning \nand increase with gusts around 35 kts expected. These increased \nwinds last through the afternoon before reducing but remaining \nbreezy. Gusts look to cut off into the late night with moderate west-\nnorthwest winds prevailing. These winds look to turn northerly into \nearly wednesday.\n\nFor the rest of southern Nevada, northwest Arizona and southeast \nCalifornia...For the 12Z Forecast Package....Mostly clear skies are \nexpected through the TAF period. Winds across much of the region \nincrease into the late morning with gusts exceeding 30 kts in most \nareas but winds will reduce into the evening and night but remain \nbreezy. KDAG looks be the major exception with moderate west winds \nthrough the morning and breezy northwest winds arriving into the \nafternoon with peak gusts just over 20 kts before winds reduce into \nthe evening. Most sites will see gusts cut off into the late night, \nhowever breezy northerly winds look to last at KIFP and KEED through \nthe night and restrengthen there just beyond the end of the TAF \nperiod.\n\n&&\n\n.SPOTTER INFORMATION STATEMENT...Spotters are encouraged to report\nany significant weather or impacts according to standard operating\nprocedures.\n\n&&\n\n$$\n\nDISCUSSION...Gorelow\nAVIATION...Murdock\n\nFor more forecast information...see us on our webpage:\nhttps://weather.gov/lasvegas or follow us on Facebook and Twitter\n",
-    "risk": "MEDIUM",
+    "issued_at": "2026-12-22T19:57:00+00:00",
+    "product_id": "95934069-1aa6-4cb3-b2ac-30dc089b6665",
+    "text": "\n000\nFXUS65 KVEF 221957\nAFDVEF\n\nArea Forecast Discussion\nNational Weather Service Las Vegas NV\n1157 AM PST Tue Dec 22 2026\n\n.KEY MESSAGES...\n\n* Gusty and cold northerly winds will persist through this\n  evening, and continue into tomorrow along the Colorado River\n  Valley.\n \n* Temperatures fall to the lowest values of the season so far,\n  with widespread freezing temperatures in desert valleys \n  Wednesday and Thursday mornings.\n\n&&\n\n.DISCUSSION...through next Tuesday.\n\nExpansive Western US trough has brought blustery and cold\nconditions to the region today. In fact, this mornings 12z VEF\nsounding sampled -30C temperatures at 500mb, and -12C at 700mb \n(roughly near 10kft MSL), suggesting some of the coldest air we've\nseen this season filtering in. Surface high pressure building in\nacross the Great Basin will keep northerly winds going into\nWednesday, especially along the Colorado River Valley, though\nintensity will decrease somewhat after dark. These elevated winds\nwill keep the lower atmosphere somewhat mixed, which will help \nmoderate temperatures overnight very slightly - but we still \nanticipate a very cold night in store, with widespread freezing \ntemperatures in all but the lowest desert valley floors. Similar \nconditions are expected again tomorrow night into Thursday \nmorning, with lighter winds expected but increasing high cloud \ncover. \n\nWith cold temperatures expected the next couple of nights, and\nblustery conditions bringing a respectable wind chill, we\nrecommend bundling up if outdoors and minimizing outdoor exposure\nif possible. Low temperatures across the edges of the Las Vegas\nValley will likely drop into the 20s the next couple of nights,\nwhile parts of the lower Colorado River Valley near Needles and\nMohave Valley may observe their first freeze by Thursday morning.\nHard freezes with low temperatures of 15 to 25 are also expected\nin the Pahrump Valley and in the Kingman area. \n\nConditions will gradually moderate as we head through the\nremainder of the week and into the weekend, but there continues \nto be a signal for a return of wetter conditions as we approach \nNYE. \n\n&&\n\n.AVIATION...For Harry Reid...For the 18Z Forecast Package...Gusty \nnortherly winds will continue into the evening, with sustained \nspeeds of 20 to 25 knots and gusts to around 35 knots expected. \nThere is a 30 percent chance of seeing a few gusts to 40 knots, with \nthe most likely timing between 19Z and 23Z. Winds will diminish \nthrough the evening, with gusts becoming less prominent, but breezy \nnortherly winds will return Wednesday. Occasional gusts can also be \nexpected, although they should peak in the 20 to 25 knot range. VFR \nconditions will prevail through Wednesday under mainly clear skies. \n\nFor the rest of southern Nevada, northwest Arizona and southeast \nCalifornia...For the 18Z Forecast Package...Gusty northerly winds \ncan be expected across much of the region through this evening. The \nstrongest winds will be seen at the Las Vegas and Colorado River \nValley TAF sites, where gusts of 30 to 35 knots will be common. \nWinds will also be gusty across the western Mojave Desert near KDAG, \nalthough directions will initially be west to northwest before \nturning northerly by mid-afternoon. Most areas will see winds \ndiminish overnight, with the exception being the Colorado River \nValley, where gusty conditions will persist into Wednesday. VFR \nconditions will prevail area-wide under mainly clear skies. \n\n&&\n\n.SPOTTER INFORMATION STATEMENT...Spotters are encouraged to report\nany significant weather or impacts according to standard operating\nprocedures.\n\n&&\n\n$$\n\nDISCUSSION...Outler\nAVIATION...Planz\n\nFor more forecast information...see us on our webpage:\nhttps://weather.gov/lasvegas or follow us on Facebook and Twitter\n",
+    "risk": "LOW",
     "high_terms": [],
-    "convective_terms": [
-      "showers",
-      "shower"
-    ],
+    "convective_terms": [],
     "negative_signals": 0,
-    "snippet": "The trough and associated cold front have pushed through the region, leaving just a few trailing light showers mainly south of Interstate 15. These showers will continue to dissipate overnight, with partly cloudy skies expected today.",
+    "snippet": "No notable convective wording found in the latest Las Vegas AFD.",
     "source": "NWS Las Vegas Area Forecast Discussion"
   },
   "radar": {
     "available": true,
-    "latest_time_utc": "2026-12-22T18:44:59+00:00",
-    "prior_time_utc": "2026-12-22T18:14:59+00:00",
+    "latest_time_utc": "2026-12-22T20:58:55+00:00",
+    "prior_time_utc": "2026-12-22T20:28:55+00:00",
     "current": {
       "echo_fraction_by_radius": {
         "0": 0.0,
@@ -212,16 +184,16 @@
       "strike_type": "between",
       "floor_strike": 50.0,
       "cap_strike": 51.0,
-      "yes_bid": 0.77,
-      "yes_ask": 0.85,
-      "last_price": 0.85,
-      "market_mid": 0.81,
+      "yes_bid": 0.91,
+      "yes_ask": 0.95,
+      "last_price": 0.95,
+      "market_mid": 0.9299999999999999,
       "close_time": "2026-12-23T07:59:00Z",
       "occurrence_datetime": "2026-12-23T15:00:00Z",
       "updated_time": "2026-12-21T15:00:01.692182Z",
-      "model_probability": 0.6056910569105691,
-      "edge_vs_ask": -0.24430894308943085,
-      "difference": -0.20430894308943093
+      "model_probability": 0.685222001325381,
+      "edge_vs_ask": -0.26477799867461893,
+      "difference": -0.2447779986746189
     },
     {
       "ticker": "KXHIGHTLV-26DEC22-B52.5",
@@ -231,35 +203,16 @@
       "strike_type": "between",
       "floor_strike": 52.0,
       "cap_strike": 53.0,
-      "yes_bid": 0.16,
-      "yes_ask": 0.21,
-      "last_price": 0.15,
-      "market_mid": 0.185,
+      "yes_bid": 0.06,
+      "yes_ask": 0.07,
+      "last_price": 0.07,
+      "market_mid": 0.065,
       "close_time": "2026-12-23T07:59:00Z",
       "occurrence_datetime": "2026-12-23T15:00:00Z",
       "updated_time": "2026-12-21T15:00:01.692182Z",
-      "model_probability": 0.2804878048780488,
-      "edge_vs_ask": 0.07048780487804882,
-      "difference": 0.09548780487804881
-    },
-    {
-      "ticker": "KXHIGHTLV-26DEC22-B48.5",
-      "event_ticker": "KXHIGHTLV-26DEC22",
-      "title": "Will the maximum temperature be 48-49\u00b0 on Dec 22, 2026?",
-      "subtitle": "48\u00b0 to 49\u00b0",
-      "strike_type": "between",
-      "floor_strike": 48.0,
-      "cap_strike": 49.0,
-      "yes_bid": 0.0,
-      "yes_ask": 0.01,
-      "last_price": 0.01,
-      "market_mid": 0.005,
-      "close_time": "2026-12-23T07:59:00Z",
-      "occurrence_datetime": "2026-12-23T15:00:00Z",
-      "updated_time": "2026-12-21T15:00:01.692182Z",
-      "model_probability": 0.06368563685636858,
-      "edge_vs_ask": 0.053685636856368575,
-      "difference": 0.05868563685636858
+      "model_probability": 0.23459244532803183,
+      "edge_vs_ask": 0.16459244532803183,
+      "difference": 0.16959244532803183
     },
     {
       "ticker": "KXHIGHTLV-26DEC22-B54.5",
@@ -276,9 +229,28 @@
       "close_time": "2026-12-23T07:59:00Z",
       "occurrence_datetime": "2026-12-23T15:00:00Z",
       "updated_time": "2026-12-21T15:00:01.692182Z",
-      "model_probability": 0.05013550135501355,
-      "edge_vs_ask": 0.04013550135501355,
-      "difference": 0.045135501355013555
+      "model_probability": 0.04903909874088801,
+      "edge_vs_ask": 0.039039098740888005,
+      "difference": 0.04403909874088801
+    },
+    {
+      "ticker": "KXHIGHTLV-26DEC22-B48.5",
+      "event_ticker": "KXHIGHTLV-26DEC22",
+      "title": "Will the maximum temperature be 48-49\u00b0 on Dec 22, 2026?",
+      "subtitle": "48\u00b0 to 49\u00b0",
+      "strike_type": "between",
+      "floor_strike": 48.0,
+      "cap_strike": 49.0,
+      "yes_bid": 0.0,
+      "yes_ask": 0.01,
+      "last_price": 0.01,
+      "market_mid": 0.005,
+      "close_time": "2026-12-23T07:59:00Z",
+      "occurrence_datetime": "2026-12-23T15:00:00Z",
+      "updated_time": "2026-12-21T15:00:01.692182Z",
+      "model_probability": 0.031146454605699137,
+      "edge_vs_ask": 0.02114645460569914,
+      "difference": 0.026146454605699136
     },
     {
       "ticker": "KXHIGHTLV-26DEC22-T55",
@@ -320,23 +292,22 @@
     }
   ],
   "model_method": "nws_anchored",
-  "model_bundle": "h11.joblib",
-  "observed_floor_f": 48.92,
+  "model_bundle": "h13.joblib",
+  "observed_floor_f": 49.0,
   "model_predicted_high_f": 51.0,
   "model_correction_f": 0.0,
   "likely_low_f": 50,
-  "likely_high_f": 53,
+  "likely_high_f": 52,
   "confidence": "LOW",
-  "model_mae_f": 1.0124503306570194,
+  "model_mae_f": 0.7550828445090019,
   "distribution": {
-    "48": 0.01829268292682927,
-    "49": 0.0453929539295393,
-    "50": 0.2215447154471545,
-    "51": 0.38414634146341464,
-    "52": 0.19444444444444445,
-    "53": 0.08604336043360433,
-    "54": 0.03184281842818428,
-    "55": 0.01829268292682927
+    "49": 0.031146454605699137,
+    "50": 0.22995361166335324,
+    "51": 0.4552683896620278,
+    "52": 0.21669980119284296,
+    "53": 0.017892644135188866,
+    "54": 0.017892644135188866,
+    "55": 0.031146454605699137
   },
   "bucket_probability_total": 1.0,
   "largest_model_ask_gap": {
@@ -347,16 +318,16 @@
     "strike_type": "between",
     "floor_strike": 52.0,
     "cap_strike": 53.0,
-    "yes_bid": 0.16,
-    "yes_ask": 0.21,
-    "last_price": 0.15,
-    "market_mid": 0.185,
+    "yes_bid": 0.06,
+    "yes_ask": 0.07,
+    "last_price": 0.07,
+    "market_mid": 0.065,
     "close_time": "2026-12-23T07:59:00Z",
     "occurrence_datetime": "2026-12-23T15:00:00Z",
     "updated_time": "2026-12-21T15:00:01.692182Z",
-    "model_probability": 0.2804878048780488,
-    "edge_vs_ask": 0.07048780487804882,
-    "difference": 0.09548780487804881
+    "model_probability": 0.23459244532803183,
+    "edge_vs_ask": 0.16459244532803183,
+    "difference": 0.16959244532803183
   },
   "research_status": "WEATHER RISK \u2014 WAIT",
   "satellite": {
@@ -367,19 +338,19 @@
     "mean_cloud_fraction_2h": 0.25,
     "cloud_fraction_trend_2h": 0.0,
     "latest_cloud_fraction_below_20000": 0.25,
-    "geocolor_image_url": "https://cdn.star.nesdis.noaa.gov/WFO/vef/GEOCOLOR/20263561850_GOES18-ABI-vef-GEOCOLOR-600x600.jpg",
-    "geocolor_time_utc": "2026-12-22T18:50:00+00:00",
-    "infrared_image_url": null,
-    "infrared_time_utc": null,
+    "geocolor_image_url": null,
+    "geocolor_time_utc": null,
+    "infrared_image_url": "https://cdn.star.nesdis.noaa.gov/WFO/vef/13/20263562040_GOES18-ABI-vef-13-600x600.jpg",
+    "infrared_time_utc": "2026-12-22T20:40:00+00:00",
     "errors": [
-      "Band 13: HTTPSConnectionPool(host='www.star.nesdis.noaa.gov', port=443): Read timed out. (read timeout=30)"
+      "GeoColor: HTTPSConnectionPool(host='www.star.nesdis.noaa.gov', port=443): Read timed out. (read timeout=30)"
     ],
     "image_note": "GOES images are a visual cross-check in this version. The shading label uses KLAS-observed sky cover and does not alter the validated temperature prediction.",
     "source": "NOAA/NESDIS/STAR GOES imagery + KLAS METAR sky cover"
   },
   "wethr": {
     "available": false,
-    "collected_at_local": "2026-12-22T11:11:09.156807-08:00",
+    "collected_at_local": "2026-12-22T13:19:18.267650-08:00",
     "models": {
       "HRRR": {
         "available": false,
@@ -419,7 +390,7 @@
     },
     "source": "Wethr.net Forecasts API v2",
     "research_only": true,
-    "observed_floor_f": 48.92
+    "observed_floor_f": 49.0
   },
   "wethr_observed_high": {
     "available": false,
@@ -430,7 +401,7 @@
   "historical_analogs": {
     "available": false
   },
-  "next_update_local": "2026-12-22T11:20:00-08:00",
+  "next_update_local": "2026-12-22T13:20:00-08:00",
   "model_accuracy": {
     "7_day": [
       {
@@ -596,6 +567,15 @@
       "checkpoint_hour": 11.0,
       "latest_precise_temp_f": 48.02,
       "latest_temp_f": 48.0,
+      "six_hour_max_f": 48.0,
+      "model_predicted_high_f": 51.0,
+      "nws_am_forecast_high_f": 51.0,
+      "weather_risk": "HIGH"
+    },
+    {
+      "checkpoint_hour": 13.0,
+      "latest_precise_temp_f": 48.92,
+      "latest_temp_f": 49.0,
       "six_hour_max_f": 48.0,
       "model_predicted_high_f": 51.0,
       "nws_am_forecast_high_f": 51.0,
