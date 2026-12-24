@@ -1,6 +1,6 @@
 {
   "date": "2026-12-24",
-  "updated_at_local": "2026-12-24T13:11:45.286353-08:00",
+  "updated_at_local": "2026-12-24T13:14:48.629341-08:00",
   "latest_metar_time": "2026-12-24T12:56:00-08:00",
   "latest_temp_f": 46.0,
   "latest_precise_temp_f": 46.04,
@@ -149,8 +149,8 @@
   },
   "radar": {
     "available": true,
-    "latest_time_utc": "2026-12-24T20:42:59+00:00",
-    "prior_time_utc": "2026-12-24T20:12:59+00:00",
+    "latest_time_utc": "2026-12-24T21:04:59+00:00",
+    "prior_time_utc": "2026-12-24T20:34:59+00:00",
     "current": {
       "echo_fraction_by_radius": {
         "0": 0.0,
@@ -185,16 +185,16 @@
       "strike_type": "between",
       "floor_strike": 48.0,
       "cap_strike": 49.0,
-      "yes_bid": 0.19,
-      "yes_ask": 0.29,
-      "last_price": 0.3,
-      "market_mid": 0.24,
+      "yes_bid": 0.23,
+      "yes_ask": 0.32,
+      "last_price": 0.26,
+      "market_mid": 0.275,
       "close_time": "2026-12-25T07:59:00Z",
       "occurrence_datetime": "2026-12-25T15:00:00Z",
       "updated_time": "2026-12-23T15:00:01.420866Z",
       "model_probability": 0.6719681908548708,
-      "edge_vs_ask": 0.3819681908548708,
-      "difference": 0.4319681908548708
+      "edge_vs_ask": 0.3519681908548708,
+      "difference": 0.3969681908548708
     },
     {
       "ticker": "KXHIGHTLV-26DEC24-B46.5",
@@ -204,15 +204,15 @@
       "strike_type": "between",
       "floor_strike": 46.0,
       "cap_strike": 47.0,
-      "yes_bid": 0.69,
-      "yes_ask": 0.79,
-      "last_price": 0.69,
+      "yes_bid": 0.7,
+      "yes_ask": 0.78,
+      "last_price": 0.78,
       "market_mid": 0.74,
       "close_time": "2026-12-25T07:59:00Z",
       "occurrence_datetime": "2026-12-25T15:00:00Z",
       "updated_time": "2026-12-23T15:00:01.420866Z",
       "model_probability": 0.26110006626905236,
-      "edge_vs_ask": -0.5288999337309477,
+      "edge_vs_ask": -0.5188999337309477,
       "difference": -0.47889993373094764
     },
     {
@@ -319,16 +319,16 @@
     "strike_type": "between",
     "floor_strike": 48.0,
     "cap_strike": 49.0,
-    "yes_bid": 0.19,
-    "yes_ask": 0.29,
-    "last_price": 0.3,
-    "market_mid": 0.24,
+    "yes_bid": 0.23,
+    "yes_ask": 0.32,
+    "last_price": 0.26,
+    "market_mid": 0.275,
     "close_time": "2026-12-25T07:59:00Z",
     "occurrence_datetime": "2026-12-25T15:00:00Z",
     "updated_time": "2026-12-23T15:00:01.420866Z",
     "model_probability": 0.6719681908548708,
-    "edge_vs_ask": 0.3819681908548708,
-    "difference": 0.4319681908548708
+    "edge_vs_ask": 0.3519681908548708,
+    "difference": 0.3969681908548708
   },
   "research_status": "EDGE WATCH \u2014 WEATHER RISK MEDIUM",
   "satellite": {
@@ -349,7 +349,7 @@
   },
   "wethr": {
     "available": false,
-    "collected_at_local": "2026-12-24T13:11:09.077408-08:00",
+    "collected_at_local": "2026-12-24T13:14:37.074753-08:00",
     "models": {
       "HRRR": {
         "available": false,
