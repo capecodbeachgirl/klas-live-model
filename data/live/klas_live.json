@@ -1,16 +1,16 @@
 {
   "date": "2026-12-31",
-  "updated_at_local": "2026-12-31T01:43:50.494887-08:00",
-  "latest_metar_time": "2026-12-31T00:56:00-08:00",
-  "latest_temp_f": 54.0,
-  "latest_precise_temp_f": 53.96,
+  "updated_at_local": "2026-12-31T04:08:50.624979-08:00",
+  "latest_metar_time": "2026-12-31T03:56:00-08:00",
+  "latest_temp_f": 53.0,
+  "latest_precise_temp_f": 53.06,
   "latest_dewpoint_f": 41.0,
-  "raw_metar_peak_f": 54.0,
+  "raw_metar_peak_f": 53.96,
   "precise_metar_peak_f": 53.96,
   "six_hour_max_f": null,
-  "six_hour_max_report_time": null,
+  "six_hour_max_report_time": "2026-12-31T03:56:00-08:00",
   "nws_am_forecast_high_f": 62.0,
-  "nws_am_issued_at": "2026-12-31T01:32:00-08:00",
+  "nws_am_issued_at": "2026-12-31T04:02:00-08:00",
   "checkpoint_hour": null,
   "weather_risk": "MEDIUM",
   "weather_reasons": [
@@ -28,30 +28,6 @@
   "nws_live_forecast": {
     "available": true,
     "hours": [
-      {
-        "time": "2026-12-31T01:00:00-08:00",
-        "temp_f": 53.0,
-        "pop_pct": 3.0,
-        "short_forecast": "Mostly Cloudy",
-        "wind_speed": "9 mph",
-        "wind_direction": "SE"
-      },
-      {
-        "time": "2026-12-31T02:00:00-08:00",
-        "temp_f": 52.0,
-        "pop_pct": 3.0,
-        "short_forecast": "Mostly Cloudy",
-        "wind_speed": "9 mph",
-        "wind_direction": "SE"
-      },
-      {
-        "time": "2026-12-31T03:00:00-08:00",
-        "temp_f": 51.0,
-        "pop_pct": 3.0,
-        "short_forecast": "Mostly Cloudy",
-        "wind_speed": "8 mph",
-        "wind_direction": "SE"
-      },
       {
         "time": "2026-12-31T04:00:00-08:00",
         "temp_f": 51.0,
@@ -196,18 +172,6 @@
     "max_sky_cover_pct": 88.0,
     "sky_hours": [
       {
-        "time": "2026-12-31T01:00:00-08:00",
-        "sky_cover_pct": 79.0
-      },
-      {
-        "time": "2026-12-31T02:00:00-08:00",
-        "sky_cover_pct": 73.0
-      },
-      {
-        "time": "2026-12-31T03:00:00-08:00",
-        "sky_cover_pct": 76.0
-      },
-      {
         "time": "2026-12-31T04:00:00-08:00",
         "sky_cover_pct": 82.0
       },
@@ -283,24 +247,26 @@
   },
   "afd": {
     "available": true,
-    "issued_at": "2026-12-31T05:52:00+00:00",
-    "product_id": "41013c58-8a3b-451b-822e-16f193ab74dd",
-    "text": "\n000\nFXUS65 KVEF 310552\nAFDVEF\n\nArea Forecast Discussion\nNational Weather Service Las Vegas NV\n952 PM PST Wed Dec 30 2026\n\n.KEY MESSAGES...\n\n* A significant winter storm will bring blizzard conditions to the \n  Sierra Nevada through late-Friday as well as heavy snowfall to \n  Inyo, Esmeralda, Nye, and Clark County mountains.\n\n* Widespread heavy rainfall will push eastward through the region \n  through the remainder of the week, with instances of both river \n  and flash flooding possible.\n\n* Gusty south winds will favor the southern Great Basin today and\n  Thursday, shifting to the Mojave Desert and Colorado River\n  Valley on Friday.\n  \n\n&&\n\n.DISCUSSION...through early next week.\n\nThis afternoons satellite imagery depicts an impressive\natmospheric set up across the region, with a broad and deep trough\nacross much of the northeastern Pacific Ocean and a strong\nsouthwesterly flow taking aim at central California. This flow\npattern has dragged a potent atmospheric river across Northern\nCalifornia and into the Sierra, with heavy snow and blizzard\nconditions ongoing in much of the Sierra range. Meanwhile,\nspillover precipitation has begun in earnest across the Owens\nValley, with Bishop airport recording 1.25 inches of rain so far,\nexceeding the previous record for the date of 1.07 inches of \nrainfall set in 1951. This atmospheric river will continue to sag\nsouthward overnight with precipitation increasing across the\nremainder of Inyo County and into the Western Mojave Desert by\nThursday morning. Additionally, light rainfall will spread into\nparts of southern Nevada Thursday, generally along and east of \nI-15 corridor through Thursday afternoon, and spreading further\neast after dark. \n\nHeaviest precipitation for areas outside of the Sierra and Owens\nValley remains focused on Friday, when a deep low approaches\nsouthern California and a strong south-southeasterly oriented\nmoisture plume takes aim at the Mojave Desert and southern Great\nBasin. Widespread rainfall of 0.50-1.50 inches remains expected as\nthis plume moves through. There may even be enough instability for\na few thunderstorms, especially along the cold frontal boundary,\nas it pushes across the deserts in the afternoon and evening.\nGiven very strong low level wind fields, a few strong gusts could\naccompany this front as well. Have expanded the flood watch to be\nareawide with these concerns in mind, and issued a wind advisory\nfor the Colorado River Valley and adjacent areas Friday afternoon\nand evening. \n\nAs for winter weather impacts, snowfall measured in feet is\nalready underway across the Sierra with heavy snow occuring across\nthe White Mountains and higher peaks of Esmeralda County as well.\nThis will continue through Friday with periods of bursts and \nbreaks in the heavier snowfall. Further east, snowfall across the \nSpring Mountains and Sheep Range will hold off until after \nmidnight but increasing rain and snow showers are expected \nthereafter. Snow levels will remain in the 7000-8000 foot range \nthrough Friday, so snow accumulations will be wet and slushy if \nany at all across most of Kyle Canyon through Friday morning, with\nsnowfall rates and efficiency becoming much higher Friday as the \nprimary moisture band moves through. Storm total snow\naccumulations of 6-12 inches remain expected in the Spring\nmountains above 7000 feet, with 1-2 feet or more above 8000 feet. \n\nPrecipitation will wrap from west to east Friday night into\nSaturday morning as the low pressure system moves east. A few\nlingering showers can be expected in the higher terrain, but\nconditions will rapidly improve through the day. Westerly wind \ngusts will be on the increase however across the western Mojave \nDesert that may eventually necessitate a wind headline. \nThereafter, additional precipitation will spread into the Sierra \non Sunday but generally light precipitation is expected. \nThereafter, high pressure ridging will build in across the West \nproviding a reprieve in the stormy conditions. \n\n&&\n\n.AVIATION...For Harry Reid...For the 06Z Forecast\nPackage...Southeasterly winds are expected through the forecast \nperiod. Speeds around 8KT tonight will increase to 10-12KT by mid-\nmorning, with gusts to around 20KT expected through early evening \nbefore winds and gusts diminish. Ceilings are the primary aviation\nconcern, along with the onset of rain showers. Expect terrain \nobscuration due to lowering ceilings, with a SCT-BKN deck around \n7-8kft expected to develop tonight, decreasing to around 5kft mid-\nmorning onward. Showers will initially be focused over the higher \nterrain surrounding the valley, with a window during the late \nafternoon and early evening for showers to move across the Valley.\nThere is roughly a 45% chance that ceilings drop to around 3kft \nwith these rain showers if one passes over the terminal. Vicinity \nshowers will persist beyond the end of the forecast period.\n\n\nFor the rest of southern Nevada, northwest Arizona and southeast\nCalifornia...For the 06Z Forecast Package...Heavy snow over the \nSierra and rain showers across the Owens Valley/KBIH will continue\nthrough the forecast period, with showers expanding across the SW\nGreat Basin and western Mojave Desert/KDAG by early morning. \nDecreased ceilings to 2-4kft can be expected with these showers, \npossibly lower where heavy rain develops, along with visibility \nreductions as low as 2-3SM. Elsewhere, expect showers to develop \nover the higher terrain surrounding the Las Vegas Valley by late \nmorning, with potential for these showers to move across lower \nelevations during the afternoon and evening. Outside of showers, \nexpect ceilings around 8-10kft to gradually decrease to 5-6kft, \nwith winds maintaining a southerly to southeasterly direction with\nat least intermittent gusts to 20-25KT, especially late morning \nand afternoon. KDAG remains the outlier with winds, remaining \naround 5-10KT and somewhat variable through the period.\n\n&&\n\n.SPOTTER INFORMATION STATEMENT...Spotters are encouraged to report\nany significant weather or impacts according to standard operating\nprocedures.\n\n&&\n\n$$\n\nDISCUSSION...Outler\nAVIATION...Phillipson\n\nFor more forecast information...see us on our webpage:\nhttps://weather.gov/lasvegas or follow us on Facebook and Twitter\n",
-    "risk": "MEDIUM",
+    "issued_at": "2026-12-31T11:25:00+00:00",
+    "product_id": "897e4669-374d-4239-809b-9772bd7d3dda",
+    "text": "\n000\nFXUS65 KVEF 311125\nAFDVEF\n\nArea Forecast Discussion\nNational Weather Service Las Vegas NV\n325 AM PST Thu Dec 31 2026\n\n.KEY MESSAGES...\n\n* A significant winter storm will bring blizzard conditions to the \n  Sierra Nevada through late-Friday as well as heavy snowfall to \n  Inyo, Esmeralda, Nye, and Clark County mountains.\n\n* Widespread heavy rainfall will push eastward through the region \n  through the remainder of the week, with instances of both river \n  and flash flooding possible.\n\n* Gusty south winds will favor the southern Great Basin today and\n  Thursday, shifting to the Mojave Desert and Colorado River\n  Valley on Friday. \n\n&&\n\n\n.DISCUSSION...Today through Tuesday.\n\nContinuing to watch the impacts of atmospheric river moisture as it \nslams into California mountains associated with a deep closed low \noff the coast of the Pacific Northwest. The center of the low is \nstill progged to swing into the Desert Southwest late-Friday, \nbringing widespread rainfall, mountain snow, and gusty winds to the \nregion. A large amount of this moisture will be intercepted by the \nSierra Nevada through late-Friday, resulting in significant amounts \nof snowfall. As of Wednesday afternoon, Aspendell (around 8500 ft) \nhad received over 12 inches of snow. Sierra spill-over moisture will \nallow for heavy snow to continue to fall on the White Mountains as \nwell as higher elevations of the Esmeralda, central Nye, and Clark \nCounty mountains. The warm nature of this moisture will result in \nsnow levels favoring the higher range of 7000 to 8000 feet today, \ndropping to between 5500 and 6500 feet late-Friday when the center \nof the low moves overhead. While the center of the low will bring \ncooler air aloft, it will change the trajectory of the moisture from \nsouthwesterly to southerly, which could result in higher snow levels \nthan currently forecast. As a result of exact snow level \nuncertainty, we are the least confident in forecast snow amounts at \nlocations between 5000 and 7000 feet, as much of the precipitation \nmay fall as rain to start. The Blizzard Warning for the eastern \nSierra Slopes and the Winter Storm Warnings for the White Mountains, \nEsmeralda County, central Nye County, and the Clark County Mountains \nremains in good shape. Confidence in very heavy snow above 8000 feet \nremains very high, with Lee Canyon forecast to get up to 3 feet of \nsnow through Saturday afternoon. Kyle Canyon Road will see slushy \nconditions or light accumulations through Friday, with chances of \naccumulations increasing Friday night into Saturday as snow levels \ndrop to around 6000 feet and the main precipitation band pushes \nthrough the region.\n\nA band of light-to-moderate rainfall will set up across the forecast \narea today, with greatest precipitation rates in the higher terrain \ngenerally north and west of Interstate 15. Precipitation may start \noff very light as the air column gradually moistens. Late-tonight \nthrough Friday morning, this band of precipitation will enhance and \nshift south and east across the remainder of the forecast area. Rain \nrates will increase to moderate-to-heavy, with even further heavier \nrain rates beneath thunderstorms that form. The greatest chances of \nthunderstorms are south and east of Interstate 15. Convective \nAllowing Models continue to indicate the formation of a band of \nthunderstorms along the frontal boundary Friday afternoon along the \nColorado River Valley that will push northeastward into eastern \nClark, southern Lincoln, and Mohave counties Friday evening. If this \ncomes to fruition, expect gusty winds from its direction, lightning, \nand locally heavy precipitation (rain in the valleys and snow in the \nmountains). The Flood Watch in effect for the region remains in good \nshape, with impacts from both overhead rainfall and mountain runoff, \nwhich will result in instances of both river flooding and flash \nflooding.\n\nFinally, expect breezy-to-gusty south winds across the forecast area \nthis week. South winds will continue to range from 20 to 30 mph with \ngusts to 50 mph across the southern Great Basin through the morning. \nWinds subside this afternoon before returning on Friday and favoring \nthe Mojave Desert with similar speeds. Added the Las Vegas Valley, \nwestern Clark County, far southern Nye County, and the Morongo Basin \nto the Wind Advisory on Friday. Use caution if driving along east-\nwest thoroughfares and tie down any loose objects or remnant holiday \ndecorations outside. As the system exits the region, the western \nMojave Desert will gust from the west. A Wind Advisory has been \nissued for western San Bernardino County as a result through \nSaturday afternoon.\n\nA shortwave will bring slight chances of additional light \nprecipitation on Sunday and Monday, with minimal impacts expected. \nOtherwise, a quiet start to the next work week.\n&&\n\n\n.AVIATION...For Harry Reid...For the 12Z Forecast Package...South\nwinds will develop again around 18Z, expected slightly lower wind\nspeeds and gust today compared to yesterday with gusts up to \n20KT. Gusts will end in the evening with southeast winds around \n8KT persisting through the night and Friday morning. Showers will \napproach the valley from the west today. Generally expecting most \nof the rain and impacts to remain outside the terminals, though a \nfew showers may move through this afternoon which may contain CIGs\nto 5000-8000ft and light rain. A break in the showers is expected\novernight before a more robust area of rain moves in as early as \nFriday morning. CIGs below 5000ft and moderate to heavy rain with \nreduced visibilities are possible with this second round of \nprecipitation, though highest impacts will be after 18Z Friday. \nMountain obscuration due to lower CIGs and snow in the mountains \nto the west is likely at times starting this afternoon.\n\nFor the rest of southern Nevada, northwest Arizona and southeast \nCalifornia...For the 12Z Forecast Package... Precipitation will \ncontinue at times in California through the Southern Great Basin \ntoday and tonight. Moderate to heavy rain at times, CIGs below \n3000ft possibly falling to 1000ft at times, snow above 7000ft, \nmountain obscuration due to low CIGs, and reduced visibility due to \nrain will be possible with this precipitation with the highest \nchances for impacts through the period in Inyo County. In the \nColorado River Valley into western Arizona, it will remain dry \nthrough early Friday morning. Gusty south to southeast winds are \nexpected  again today but should be lower than yesterday. Widespread \ngusts 20-30KT are expected this afternoon before gusts end around \nsunset. Winds may turn north at KBIH by 12Z Friday morning. \nIncreasing clouds are expected areawide, with CIGs around 10kft \ndropping to around 5-8kft late in the period.\n&&\n\n\n.SPOTTER INFORMATION STATEMENT...Spotters are encouraged to report\nany significant weather or impacts according to standard operating\nprocedures.\n\n&&\n\n$$\n\nDISCUSSION...Soulat\nAVIATION...Nickerson\n\nFor more forecast information...see us on our webpage:\nhttps://weather.gov/lasvegas or follow us on Facebook and Twitter\n",
+    "risk": "HIGH",
     "high_terms": [],
     "convective_terms": [
       "thunderstorm",
+      "convective",
+      "lightning",
       "showers",
       "shower"
     ],
     "negative_signals": 0,
-    "snippet": "There may even be enough instability for a few thunderstorms, especially along the cold frontal boundary, as it pushes across the deserts in the afternoon and evening. Further east, snowfall across the Spring Mountains and Sheep Range will hold off until after midnight but increasing rain and snow showers are expected thereafter.",
+    "snippet": "Rain rates will increase to moderate-to-heavy, with even further heavier rain rates beneath thunderstorms that form. The greatest chances of thunderstorms are south and east of Interstate 15.",
     "source": "NWS Las Vegas Area Forecast Discussion"
   },
   "radar": {
     "available": true,
-    "latest_time_utc": "2026-12-28T22:02:54+00:00",
-    "prior_time_utc": "2026-12-28T21:32:54+00:00",
+    "latest_time_utc": "2026-12-30T21:52:58+00:00",
+    "prior_time_utc": "2026-12-30T21:22:58+00:00",
     "current": {
       "echo_fraction_by_radius": {},
       "nearest_echo_miles": null
@@ -321,21 +287,21 @@
     "available": true,
     "risk": "HIGH",
     "summary": "Heavy observed cloud cover may be suppressing solar heating at KLAS",
-    "latest_cloud_fraction": 0.875,
-    "mean_cloud_fraction_2h": 0.875,
-    "cloud_fraction_trend_2h": null,
-    "latest_cloud_fraction_below_20000": 0.25,
-    "geocolor_image_url": "https://cdn.star.nesdis.noaa.gov/WFO/vef/GEOCOLOR/20263650920_GOES18-ABI-vef-GEOCOLOR-600x600.jpg",
-    "geocolor_time_utc": "2026-12-31T09:20:00+00:00",
-    "infrared_image_url": "https://cdn.star.nesdis.noaa.gov/WFO/vef/13/20263650920_GOES18-ABI-vef-13-600x600.jpg",
-    "infrared_time_utc": "2026-12-31T09:20:00+00:00",
+    "latest_cloud_fraction": 1.0,
+    "mean_cloud_fraction_2h": 0.9583333333333334,
+    "cloud_fraction_trend_2h": 0.0,
+    "latest_cloud_fraction_below_20000": 1.0,
+    "geocolor_image_url": "https://cdn.star.nesdis.noaa.gov/WFO/vef/GEOCOLOR/20263651140_GOES18-ABI-vef-GEOCOLOR-600x600.jpg",
+    "geocolor_time_utc": "2026-12-31T11:40:00+00:00",
+    "infrared_image_url": "https://cdn.star.nesdis.noaa.gov/WFO/vef/13/20263651140_GOES18-ABI-vef-13-600x600.jpg",
+    "infrared_time_utc": "2026-12-31T11:40:00+00:00",
     "errors": [],
     "image_note": "GOES images are a visual cross-check in this version. The shading label uses KLAS-observed sky cover and does not alter the validated temperature prediction.",
     "source": "NOAA/NESDIS/STAR GOES imagery + KLAS METAR sky cover"
   },
   "wethr": {
     "available": false,
-    "collected_at_local": "2026-12-31T01:43:18.002162-08:00",
+    "collected_at_local": "2026-12-31T04:08:45.508763-08:00",
     "models": {
       "HRRR": {
         "available": false,
@@ -375,7 +341,7 @@
     },
     "source": "Wethr.net Forecasts API v2",
     "research_only": true,
-    "observed_floor_f": 54.0
+    "observed_floor_f": 53.96
   },
   "wethr_observed_high": {
     "available": false,
@@ -387,7 +353,7 @@
   "historical_analogs": {
     "available": false
   },
-  "next_update_local": "2026-12-31T02:05:00-08:00",
+  "next_update_local": "2026-12-31T05:05:00-08:00",
   "model_accuracy": {
     "7_day": [
       {
@@ -544,6 +510,15 @@
       "checkpoint_hour": null,
       "latest_precise_temp_f": 53.96,
       "latest_temp_f": 54.0,
+      "six_hour_max_f": null,
+      "model_predicted_high_f": null,
+      "nws_am_forecast_high_f": 62.0,
+      "weather_risk": "MEDIUM"
+    },
+    {
+      "checkpoint_hour": null,
+      "latest_precise_temp_f": 53.06,
+      "latest_temp_f": 53.0,
       "six_hour_max_f": null,
       "model_predicted_high_f": null,
       "nws_am_forecast_high_f": 62.0,
