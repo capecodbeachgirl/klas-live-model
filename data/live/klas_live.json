@@ -1,28 +1,28 @@
 {
-  "date": "2027-01-01",
-  "updated_at_local": "2027-01-01T14:07:17.454913-08:00",
-  "latest_metar_time": "2027-01-01T13:56:00-08:00",
-  "latest_temp_f": 61.0,
-  "latest_precise_temp_f": 60.980000000000004,
-  "latest_dewpoint_f": 44.0,
-  "raw_metar_peak_f": 61.0,
-  "precise_metar_peak_f": 60.980000000000004,
-  "six_hour_max_f": 56,
-  "six_hour_max_report_time": "2027-01-01T09:56:00-08:00",
-  "nws_am_forecast_high_f": 60.0,
-  "nws_am_issued_at": "2027-01-01T03:57:00-08:00",
-  "checkpoint_hour": 14,
+  "date": "2027-01-02",
+  "updated_at_local": "2027-01-02T01:36:27.365120-08:00",
+  "latest_metar_time": "2027-01-02T00:56:00-08:00",
+  "latest_temp_f": 48.0,
+  "latest_precise_temp_f": 48.02,
+  "latest_dewpoint_f": 46.0,
+  "raw_metar_peak_f": 48.0,
+  "precise_metar_peak_f": 48.02,
+  "six_hour_max_f": null,
+  "six_hour_max_report_time": null,
+  "nws_am_forecast_high_f": 55.0,
+  "nws_am_issued_at": "2027-01-02T00:52:00-08:00",
+  "checkpoint_hour": null,
   "weather_risk": "HIGH",
   "weather_reasons": [
+    "Recent precipitation at KLAS",
     "Heavy recent cloud cover",
-    "Strong gusts up to 34 kt",
-    "NWS hourly forecast includes thunderstorm potential",
-    "NWS sky cover forecast reaches 100%",
+    "NWS rain chance reaches 70% through this evening",
+    "NWS sky cover forecast reaches 91%",
     "Las Vegas NWS discussion contains a convective/monsoon signal"
   ],
   "weather_risk_components": {
     "observed_risk": "HIGH",
-    "forecast_risk": "HIGH",
+    "forecast_risk": "MEDIUM",
     "afd_risk": "MEDIUM",
     "radar_risk": "LOW"
   },
@@ -30,95 +30,251 @@
     "available": true,
     "hours": [
       {
-        "time": "2027-01-01T14:00:00-08:00",
-        "temp_f": 60.0,
-        "pop_pct": 41.0,
-        "short_forecast": "Chance Light Rain",
-        "wind_speed": "21 mph",
-        "wind_direction": "SSE"
-      },
-      {
-        "time": "2027-01-01T15:00:00-08:00",
-        "temp_f": 61.0,
-        "pop_pct": 46.0,
-        "short_forecast": "Chance Light Rain",
-        "wind_speed": "20 mph",
-        "wind_direction": "SSE"
-      },
-      {
-        "time": "2027-01-01T16:00:00-08:00",
-        "temp_f": 60.0,
-        "pop_pct": 38.0,
-        "short_forecast": "Chance Showers And Thunderstorms",
-        "wind_speed": "20 mph",
-        "wind_direction": "SSE"
-      },
-      {
-        "time": "2027-01-01T17:00:00-08:00",
-        "temp_f": 59.0,
-        "pop_pct": 52.0,
-        "short_forecast": "Chance Showers And Thunderstorms",
-        "wind_speed": "20 mph",
-        "wind_direction": "SSE"
-      },
-      {
-        "time": "2027-01-01T18:00:00-08:00",
-        "temp_f": 58.0,
-        "pop_pct": 82.0,
-        "short_forecast": "Showers And Thunderstorms",
-        "wind_speed": "20 mph",
-        "wind_direction": "SSE"
-      },
-      {
-        "time": "2027-01-01T19:00:00-08:00",
-        "temp_f": 57.0,
-        "pop_pct": 100.0,
-        "short_forecast": "Showers And Thunderstorms",
-        "wind_speed": "20 mph",
-        "wind_direction": "SSE"
-      },
-      {
-        "time": "2027-01-01T20:00:00-08:00",
-        "temp_f": 56.0,
-        "pop_pct": 100.0,
-        "short_forecast": "Showers And Thunderstorms",
-        "wind_speed": "17 mph",
+        "time": "2027-01-02T01:00:00-08:00",
+        "temp_f": 53.0,
+        "pop_pct": 70.0,
+        "short_forecast": "Light Rain Likely",
+        "wind_speed": "13 mph",
         "wind_direction": "S"
+      },
+      {
+        "time": "2027-01-02T02:00:00-08:00",
+        "temp_f": 52.0,
+        "pop_pct": 62.0,
+        "short_forecast": "Light Rain Likely",
+        "wind_speed": "15 mph",
+        "wind_direction": "S"
+      },
+      {
+        "time": "2027-01-02T03:00:00-08:00",
+        "temp_f": 51.0,
+        "pop_pct": 35.0,
+        "short_forecast": "Chance Light Rain",
+        "wind_speed": "17 mph",
+        "wind_direction": "SSW"
+      },
+      {
+        "time": "2027-01-02T04:00:00-08:00",
+        "temp_f": 50.0,
+        "pop_pct": 22.0,
+        "short_forecast": "Slight Chance Light Rain",
+        "wind_speed": "17 mph",
+        "wind_direction": "SSW"
+      },
+      {
+        "time": "2027-01-02T05:00:00-08:00",
+        "temp_f": 49.0,
+        "pop_pct": 17.0,
+        "short_forecast": "Slight Chance Light Rain",
+        "wind_speed": "18 mph",
+        "wind_direction": "SSW"
+      },
+      {
+        "time": "2027-01-02T06:00:00-08:00",
+        "temp_f": 48.0,
+        "pop_pct": 21.0,
+        "short_forecast": "Slight Chance Light Rain",
+        "wind_speed": "18 mph",
+        "wind_direction": "SSW"
+      },
+      {
+        "time": "2027-01-02T07:00:00-08:00",
+        "temp_f": 48.0,
+        "pop_pct": 16.0,
+        "short_forecast": "Slight Chance Light Rain",
+        "wind_speed": "18 mph",
+        "wind_direction": "SSW"
+      },
+      {
+        "time": "2027-01-02T08:00:00-08:00",
+        "temp_f": 47.0,
+        "pop_pct": 8.0,
+        "short_forecast": "Mostly Cloudy",
+        "wind_speed": "17 mph",
+        "wind_direction": "SSW"
+      },
+      {
+        "time": "2027-01-02T09:00:00-08:00",
+        "temp_f": 51.0,
+        "pop_pct": 13.0,
+        "short_forecast": "Mostly Cloudy",
+        "wind_speed": "15 mph",
+        "wind_direction": "SW"
+      },
+      {
+        "time": "2027-01-02T10:00:00-08:00",
+        "temp_f": 52.0,
+        "pop_pct": 9.0,
+        "short_forecast": "Mostly Cloudy",
+        "wind_speed": "13 mph",
+        "wind_direction": "SW"
+      },
+      {
+        "time": "2027-01-02T11:00:00-08:00",
+        "temp_f": 53.0,
+        "pop_pct": 10.0,
+        "short_forecast": "Mostly Cloudy",
+        "wind_speed": "10 mph",
+        "wind_direction": "SW"
+      },
+      {
+        "time": "2027-01-02T12:00:00-08:00",
+        "temp_f": 54.0,
+        "pop_pct": 8.0,
+        "short_forecast": "Partly Sunny",
+        "wind_speed": "10 mph",
+        "wind_direction": "SW"
+      },
+      {
+        "time": "2027-01-02T13:00:00-08:00",
+        "temp_f": 55.0,
+        "pop_pct": 2.0,
+        "short_forecast": "Partly Sunny",
+        "wind_speed": "9 mph",
+        "wind_direction": "WSW"
+      },
+      {
+        "time": "2027-01-02T14:00:00-08:00",
+        "temp_f": 55.0,
+        "pop_pct": 1.0,
+        "short_forecast": "Partly Sunny",
+        "wind_speed": "9 mph",
+        "wind_direction": "WSW"
+      },
+      {
+        "time": "2027-01-02T15:00:00-08:00",
+        "temp_f": 55.0,
+        "pop_pct": 1.0,
+        "short_forecast": "Mostly Sunny",
+        "wind_speed": "8 mph",
+        "wind_direction": "WSW"
+      },
+      {
+        "time": "2027-01-02T16:00:00-08:00",
+        "temp_f": 55.0,
+        "pop_pct": 0.0,
+        "short_forecast": "Mostly Sunny",
+        "wind_speed": "7 mph",
+        "wind_direction": "WSW"
+      },
+      {
+        "time": "2027-01-02T17:00:00-08:00",
+        "temp_f": 52.0,
+        "pop_pct": 0.0,
+        "short_forecast": "Sunny",
+        "wind_speed": "7 mph",
+        "wind_direction": "SW"
+      },
+      {
+        "time": "2027-01-02T18:00:00-08:00",
+        "temp_f": 50.0,
+        "pop_pct": 0.0,
+        "short_forecast": "Mostly Clear",
+        "wind_speed": "7 mph",
+        "wind_direction": "SW"
+      },
+      {
+        "time": "2027-01-02T19:00:00-08:00",
+        "temp_f": 49.0,
+        "pop_pct": 0.0,
+        "short_forecast": "Clear",
+        "wind_speed": "8 mph",
+        "wind_direction": "SW"
+      },
+      {
+        "time": "2027-01-02T20:00:00-08:00",
+        "temp_f": 47.0,
+        "pop_pct": 0.0,
+        "short_forecast": "Clear",
+        "wind_speed": "7 mph",
+        "wind_direction": "SW"
       }
     ],
-    "max_pop_pct": 100.0,
-    "thunder_possible": true,
+    "max_pop_pct": 70.0,
+    "thunder_possible": false,
     "rain_possible": true,
-    "summary": "NWS hourly forecast includes thunderstorms",
-    "max_sky_cover_pct": 100.0,
+    "summary": "NWS hourly forecast includes showers/rain",
+    "max_sky_cover_pct": 91.0,
     "sky_hours": [
       {
-        "time": "2027-01-01T14:00:00-08:00",
+        "time": "2027-01-02T01:00:00-08:00",
+        "sky_cover_pct": 85.0
+      },
+      {
+        "time": "2027-01-02T02:00:00-08:00",
+        "sky_cover_pct": 91.0
+      },
+      {
+        "time": "2027-01-02T03:00:00-08:00",
+        "sky_cover_pct": 76.0
+      },
+      {
+        "time": "2027-01-02T04:00:00-08:00",
+        "sky_cover_pct": 63.0
+      },
+      {
+        "time": "2027-01-02T05:00:00-08:00",
+        "sky_cover_pct": 58.0
+      },
+      {
+        "time": "2027-01-02T06:00:00-08:00",
+        "sky_cover_pct": 68.0
+      },
+      {
+        "time": "2027-01-02T07:00:00-08:00",
+        "sky_cover_pct": 84.0
+      },
+      {
+        "time": "2027-01-02T08:00:00-08:00",
+        "sky_cover_pct": 81.0
+      },
+      {
+        "time": "2027-01-02T09:00:00-08:00",
+        "sky_cover_pct": 78.0
+      },
+      {
+        "time": "2027-01-02T10:00:00-08:00",
+        "sky_cover_pct": 85.0
+      },
+      {
+        "time": "2027-01-02T11:00:00-08:00",
         "sky_cover_pct": 74.0
       },
       {
-        "time": "2027-01-01T15:00:00-08:00",
-        "sky_cover_pct": 79.0
+        "time": "2027-01-02T12:00:00-08:00",
+        "sky_cover_pct": 66.0
       },
       {
-        "time": "2027-01-01T16:00:00-08:00",
-        "sky_cover_pct": 82.0
+        "time": "2027-01-02T13:00:00-08:00",
+        "sky_cover_pct": 57.0
       },
       {
-        "time": "2027-01-01T17:00:00-08:00",
-        "sky_cover_pct": 86.0
+        "time": "2027-01-02T14:00:00-08:00",
+        "sky_cover_pct": 56.0
       },
       {
-        "time": "2027-01-01T18:00:00-08:00",
-        "sky_cover_pct": 88.0
+        "time": "2027-01-02T15:00:00-08:00",
+        "sky_cover_pct": 40.0
       },
       {
-        "time": "2027-01-01T19:00:00-08:00",
-        "sky_cover_pct": 100.0
+        "time": "2027-01-02T16:00:00-08:00",
+        "sky_cover_pct": 29.0
       },
       {
-        "time": "2027-01-01T20:00:00-08:00",
-        "sky_cover_pct": 100.0
+        "time": "2027-01-02T17:00:00-08:00",
+        "sky_cover_pct": 24.0
+      },
+      {
+        "time": "2027-01-02T18:00:00-08:00",
+        "sky_cover_pct": 10.0
+      },
+      {
+        "time": "2027-01-02T19:00:00-08:00",
+        "sky_cover_pct": 4.0
+      },
+      {
+        "time": "2027-01-02T20:00:00-08:00",
+        "sky_cover_pct": 3.0
       }
     ],
     "office": "VEF",
@@ -128,9 +284,9 @@
   },
   "afd": {
     "available": true,
-    "issued_at": "2027-01-01T21:32:00+00:00",
-    "product_id": "f353068c-cc80-4388-888e-4628ae549dca",
-    "text": "\n000\nFXUS65 KVEF 012132\nAFDVEF\n\nArea Forecast Discussion\nNational Weather Service Las Vegas NV\n132 PM PST Fri Jan 1 2027\n\n.KEY MESSAGES...\n\n* Widespread heavy rainfall and higher elevation snow will push\n  eastward through the region tonight, with instances of both \n  river and flash flooding possible.\n\n* Gusty south winds will persist through the evening across the \n  Mojave Desert and Colorado River Valley today.\n\n* Another round of mountain snow in the Sierra is expected Sunday. \n\n&&\n\n.DISCUSSION...through the middle of next week.\n\nAn impressive storm system Pacific storm system is moving ashore\nthis afternoon, spreading widespread heavy rainfall and gusty\nwinds across the region. Through early this afternoon, the\nheaviest rainfall has focused across our western areas,\nspecifically from near Tonopah southward through Death Valley NP\nand south into the southern California transverse ranges. Rainfall\nrates exceeding 0.25 inches per hour have been observed with this\nrain band, as well as some embedded thunder. This has led to\nconsiderable flood impacts across much of Death Valley, with road\ncrews reporting impassable roadways scattered across much of the \npark. Further east, strong south-southeasterly winds have been the\nbigger story, with wind gusts in the 45-55 mph range near Lake\nHavasu and Laughlin. These strong gusts will continue through the\nevening before gradually easing overnight. Meanwhile, the rainfall\nwill spread east through the afternoon and evening, with Las Vegas\nand the Colorado River Valley seeing their best shot of heavier\nrainfall between 3pm and midnight, and similar but slightly later\ntiming for Mohave County.  \n\nMeanwhile, snow levels crashed this morning across the Owens\nValley and near Bishop, with over 3 inches of wet snow reported,\nand light snow continuing this afternoon. Additional light to\nmoderate snow will remain possible through this evening with\nslushy accumulations of 1-3 additional inches possible. Meanwhile,\nHeavy snow continues across the Sierra and White Mountains, as\nwell as higher terrain of the southern Great Basin. The Spring\nMountains will start seeing deteriorating conditions quickly the\nremainder of the afternoon. Snow levels currently are hovering in\nthe 7500-8000 foot range, but will quickly fall by nightfall with\nsnowfall rates of 2-3 inches per hour possible during the heaviest\nprecipitation. \n\nThe low pressure system responsible for the active and wet weather\ntoday will shift eastward tonight, with just a few lingering\nmountain showers through tomorrow morning. Thereafter, and\nadditional weakening atmospheric river will drop down through the\nSierra on Sunday. Additional snowfall accumulations can be\nexpected with this storm, though spillover precipitation into the\nOwens Valley and points east looks limited. Beyond Sunday, gradual\nridging will rebuild with moderating conditions expected. \n\n\n&&\n\n.AVIATION...For Harry Reid...For the 18Z Forecast Package...\nEast winds around 10 knots are expected through 20Z and then shift \nto the southeast and become gusty through the afternoon. Speeds 10-\n15 knots with gusts to around 20 knots are expected. Most of the \nshower activity will remain west of the valley through the day, but \nwidespread rain is expected to move into the region early this \nevening. The greatest threat of highest impacts will be between 01Z \nand 08Z with CIGs down to 2-3kft, visibility down to 3SM, and \nmoderate to possibly heavy rain. It is possible that CIGs and \nvisibility could drop even lower during some of the heavier rain. \nRain will gradually diminish after midnight, with rising CIGs and \nimproved visibility; however, some areas of fog could develop, but \nconfidence remains low. \n\nFor the rest of southern Nevada, northwest Arizona and southeast \nCalifornia...For the 18Z Forecast Package...Light to moderate snow \nwill continue for the KBIH area through early afternoon with CIGs \naround 1kft and visibilities under 1SM. Conditions will improve \nslightly with CIGs rising to 3-4kft along with visibilities up to 3-\n4SM. West winds will become southerly early afternoon with gusts up \nto 20 knots. At KDAG, look for rain for much of the afternoon with \nCIGs around 2-3kft and visibilities down to 2SM. Southeast winds are \nalso expected to increase early this afternoon with gusts 30-35 \nknots through much of the overnight period. That area of moderate to \nheavy precipitation will move across the region late this afternoon \nand impact the Las Vegas Valley and Colorado River TAF this evening \nand overnight. The moderate to heavy rainfall could reduce \nvisibilities to 3SM or less for brief periods and bring CIGs down to \n2-3kft. Winds will generally be southeast to south across the \nregion, with the strongest winds in the Colorado River Valley, \nincluding KEED and KIFP, where gusts exceeding 35 knots are possible \nfrom mid-afternoon through mid-evening.\n\n&&\n\n.SPOTTER INFORMATION STATEMENT...Spotters are encouraged to report\nany significant weather or impacts according to standard operating\nprocedures.\n\n&&\n\n$$\n\nDISCUSSION...Outler\nAVIATION...Gorelow\n\nFor more forecast information...see us on our webpage:\nhttps://weather.gov/lasvegas or follow us on Facebook and Twitter\n",
+    "issued_at": "2027-01-02T06:01:00+00:00",
+    "product_id": "fb054412-e13d-4163-ae7f-eed16db242c7",
+    "text": "\n000\nFXUS65 KVEF 020601\nAFDVEF\n\nArea Forecast Discussion\nNational Weather Service Las Vegas NV\n1001 PM PST Fri Jan 1 2027\n\n.KEY MESSAGES...\n\n* Widespread heavy rainfall and higher elevation snow will push\n  eastward through the region tonight, with instances of both \n  river and flash flooding possible.\n\n* Gusty south winds will persist through the evening across the \n  Mojave Desert and Colorado River Valley today.\n\n* Another round of mountain snow in the Sierra is expected Sunday. \n\n&&\n\n.DISCUSSION...through the middle of next week.\n\nAn impressive storm system Pacific storm system is moving ashore\nthis afternoon, spreading widespread heavy rainfall and gusty\nwinds across the region. Through early this afternoon, the\nheaviest rainfall has focused across our western areas,\nspecifically from near Tonopah southward through Death Valley NP\nand south into the southern California transverse ranges. Rainfall\nrates exceeding 0.25 inches per hour have been observed with this\nrain band, as well as some embedded thunder. This has led to\nconsiderable flood impacts across much of Death Valley, with road\ncrews reporting impassable roadways scattered across much of the \npark. Further east, strong south-southeasterly winds have been the\nbigger story, with wind gusts in the 45-55 mph range near Lake\nHavasu and Laughlin. These strong gusts will continue through the\nevening before gradually easing overnight. Meanwhile, the rainfall\nwill spread east through the afternoon and evening, with Las Vegas\nand the Colorado River Valley seeing their best shot of heavier\nrainfall between 3pm and midnight, and similar but slightly later\ntiming for Mohave County.  \n\nMeanwhile, snow levels crashed this morning across the Owens\nValley and near Bishop, with over 3 inches of wet snow reported,\nand light snow continuing this afternoon. Additional light to\nmoderate snow will remain possible through this evening with\nslushy accumulations of 1-3 additional inches possible. Meanwhile,\nHeavy snow continues across the Sierra and White Mountains, as\nwell as higher terrain of the southern Great Basin. The Spring\nMountains will start seeing deteriorating conditions quickly the\nremainder of the afternoon. Snow levels currently are hovering in\nthe 7500-8000 foot range, but will quickly fall by nightfall with\nsnowfall rates of 2-3 inches per hour possible during the heaviest\nprecipitation. \n\nThe low pressure system responsible for the active and wet weather\ntoday will shift eastward tonight, with just a few lingering\nmountain showers through tomorrow morning. Thereafter, and\nadditional weakening atmospheric river will drop down through the\nSierra on Sunday. Additional snowfall accumulations can be\nexpected with this storm, though spillover precipitation into the\nOwens Valley and points east looks limited. Beyond Sunday, gradual\nridging will rebuild with moderating conditions expected. \n\n&&\n\n.AVIATION...For Harry Reid...For the 06Z Forecast Package...The main \narea of rain has moved east of the Las Vegas Valley. A few showers \nare still possible through the night, but coverage is expected to be \nmuch more limited, so only VCSH is included in the TAF through \ndaybreak. CIGs have improved, with bases currently fluctuating \nbetween 5kft and 8kft AGL. CIGs should remain in this range through \nthe night before improving after daybreak. Easterly winds in the \nwake of the precipitation should turn more southerly as the night \nprogresses, with occasional gusts to 20 knots possible. South to \nsouthwest winds with occasional gusts will persist Saturday before \ndiminishing to less than 10 knots by Saturday evening.  Given the \nwet ground and light winds expected Saturday night, patchy fog will \nbe possible, although the probability of occurrence is too low for \ninclusion in the current TAF. \n\n\nFor the rest of southern Nevada, northwest Arizona and southeast \nCalifornia...For the 06Z Forecast Package...Precipitation continues \nto move east late this evening, with the heaviest precipitation now \noccurring across the eastern third of the region. Southerly winds \ngusting to 30 knots are still expected in the Colorado River Valley \nand Mohave County overnight. Winds elsewhere will remain gusty at \ntimes but will not be as strong. In areas of precipitation, CIGs of \n3kft AGL or lower can be expected. Away from the rain, CIGs are \nexpected to improve, with bases rising to 5kft AGL or higher. South \nto southwest winds are expected in most areas Saturday, with \nceilings continuing to improve through the day. \n\n\n&&\n\n.SPOTTER INFORMATION STATEMENT...Spotters are encouraged to report\nany significant weather or impacts according to standard operating\nprocedures.\n\n&&\n\n$$\n\nDISCUSSION...Outler\nAVIATION...Planz\n\nFor more forecast information...see us on our webpage:\nhttps://weather.gov/lasvegas or follow us on Facebook and Twitter\n",
     "risk": "MEDIUM",
     "high_terms": [],
     "convective_terms": [
@@ -138,189 +294,48 @@
       "shower"
     ],
     "negative_signals": 0,
-    "snippet": "The low pressure system responsible for the active and wet weather today will shift eastward tonight, with just a few lingering mountain showers through tomorrow morning. Most of the shower activity will remain west of the valley through the day, but widespread rain is expected to move into the region early this evening.",
+    "snippet": "The low pressure system responsible for the active and wet weather today will shift eastward tonight, with just a few lingering mountain showers through tomorrow morning. A few showers are still possible through the night, but coverage is expected to be much more limited, so only VCSH is included in the TAF through daybreak.",
     "source": "NWS Las Vegas Area Forecast Discussion"
   },
   "radar": {
-    "available": false,
+    "available": true,
+    "latest_time_utc": "2026-12-30T21:52:58+00:00",
+    "prior_time_utc": "2026-12-30T21:22:58+00:00",
+    "current": {
+      "echo_fraction_by_radius": {},
+      "nearest_echo_miles": null
+    },
+    "prior": {
+      "echo_fraction_by_radius": {},
+      "nearest_echo_miles": null
+    },
     "risk": "LOW",
-    "summary": "Automated radar ring scan unavailable",
+    "approaching": false,
+    "summary": "No nearby radar echo signal detected by the coarse KLAS ring scan",
     "image_url": "https://mapservices.weather.noaa.gov/eventdriven/rest/services/radar/radar_base_reflectivity_time/ImageServer/exportImage?bbox=-115.8522%2C35.3801%2C-114.4522%2C36.7801&bboxSR=4326&imageSR=4326&size=720%2C520&format=png32&transparent=true&f=image",
-    "error": "504 Server Error: Gateway Time-out for url: https://mapservices.weather.noaa.gov/eventdriven/rest/services/radar/radar_base_reflectivity_time/ImageServer?f=json"
+    "source": "NWS MRMS base reflectivity image service"
   },
-  "model_available": true,
-  "markets": [
-    {
-      "ticker": "KXHIGHTLV-27JAN01-B61.5",
-      "event_ticker": "KXHIGHTLV-27JAN01",
-      "title": "Will the maximum temperature be 61-62\u00b0 on Jan 1, 2027?",
-      "subtitle": "61\u00b0 to 62\u00b0",
-      "strike_type": "between",
-      "floor_strike": 61.0,
-      "cap_strike": 62.0,
-      "yes_bid": 0.91,
-      "yes_ask": 0.92,
-      "last_price": 0.92,
-      "market_mid": 0.915,
-      "close_time": "2027-01-02T07:59:00Z",
-      "occurrence_datetime": "2027-01-02T15:00:00Z",
-      "updated_time": "2026-12-31T15:00:00.947389Z",
-      "model_probability": 0.9273542600896861,
-      "edge_vs_ask": 0.007354260089686093,
-      "difference": 0.012354260089686098
-    },
-    {
-      "ticker": "KXHIGHTLV-27JAN01-T62",
-      "event_ticker": "KXHIGHTLV-27JAN01",
-      "title": "Will the maximum temperature be >62\u00b0 on Jan 1, 2027?",
-      "subtitle": "63\u00b0 or above",
-      "strike_type": "greater",
-      "floor_strike": 62.0,
-      "cap_strike": null,
-      "yes_bid": 0.09,
-      "yes_ask": 0.1,
-      "last_price": 0.09,
-      "market_mid": 0.095,
-      "close_time": "2027-01-02T07:59:00Z",
-      "occurrence_datetime": "2027-01-02T15:00:00Z",
-      "updated_time": "2026-12-31T15:00:00.947389Z",
-      "model_probability": 0.07264573991031391,
-      "edge_vs_ask": -0.027354260089686097,
-      "difference": -0.022354260089686093
-    },
-    {
-      "ticker": "KXHIGHTLV-27JAN01-B55.5",
-      "event_ticker": "KXHIGHTLV-27JAN01",
-      "title": "Will the maximum temperature be 55-56\u00b0 on Jan 1, 2027?",
-      "subtitle": "55\u00b0 to 56\u00b0",
-      "strike_type": "between",
-      "floor_strike": 55.0,
-      "cap_strike": 56.0,
-      "yes_bid": 0.0,
-      "yes_ask": 0.01,
-      "last_price": 0.01,
-      "market_mid": 0.005,
-      "close_time": "2027-01-02T07:59:00Z",
-      "occurrence_datetime": "2027-01-02T15:00:00Z",
-      "updated_time": "2026-12-31T15:00:00.947389Z",
-      "model_probability": 0,
-      "edge_vs_ask": -0.01,
-      "difference": -0.005
-    },
-    {
-      "ticker": "KXHIGHTLV-27JAN01-B57.5",
-      "event_ticker": "KXHIGHTLV-27JAN01",
-      "title": "Will the maximum temperature be 57-58\u00b0 on Jan 1, 2027?",
-      "subtitle": "57\u00b0 to 58\u00b0",
-      "strike_type": "between",
-      "floor_strike": 57.0,
-      "cap_strike": 58.0,
-      "yes_bid": 0.0,
-      "yes_ask": 0.01,
-      "last_price": 0.01,
-      "market_mid": 0.005,
-      "close_time": "2027-01-02T07:59:00Z",
-      "occurrence_datetime": "2027-01-02T15:00:00Z",
-      "updated_time": "2026-12-31T15:00:00.947389Z",
-      "model_probability": 0,
-      "edge_vs_ask": -0.01,
-      "difference": -0.005
-    },
-    {
-      "ticker": "KXHIGHTLV-27JAN01-B59.5",
-      "event_ticker": "KXHIGHTLV-27JAN01",
-      "title": "Will the maximum temperature be 59-60\u00b0 on Jan 1, 2027?",
-      "subtitle": "59\u00b0 to 60\u00b0",
-      "strike_type": "between",
-      "floor_strike": 59.0,
-      "cap_strike": 60.0,
-      "yes_bid": 0.0,
-      "yes_ask": 0.01,
-      "last_price": 0.01,
-      "market_mid": 0.005,
-      "close_time": "2027-01-02T07:59:00Z",
-      "occurrence_datetime": "2027-01-02T15:00:00Z",
-      "updated_time": "2026-12-31T15:00:00.947389Z",
-      "model_probability": 0,
-      "edge_vs_ask": -0.01,
-      "difference": -0.005
-    },
-    {
-      "ticker": "KXHIGHTLV-27JAN01-T55",
-      "event_ticker": "KXHIGHTLV-27JAN01",
-      "title": "Will the maximum temperature be <55\u00b0 on Jan 1, 2027?",
-      "subtitle": "54\u00b0 or below",
-      "strike_type": "less",
-      "floor_strike": null,
-      "cap_strike": 55.0,
-      "yes_bid": 0.0,
-      "yes_ask": 0.01,
-      "last_price": 0.01,
-      "market_mid": 0.005,
-      "close_time": "2027-01-02T07:59:00Z",
-      "occurrence_datetime": "2027-01-02T15:00:00Z",
-      "updated_time": "2026-12-31T15:00:00.947389Z",
-      "model_probability": 0,
-      "edge_vs_ask": -0.01,
-      "difference": -0.005
-    }
-  ],
-  "model_method": "nws_anchored",
-  "model_bundle": "h14.joblib",
-  "observed_floor_f": 61.0,
-  "model_predicted_high_f": 61.0,
-  "model_correction_f": 1.0,
-  "likely_low_f": 61,
-  "likely_high_f": 62,
-  "confidence": "LOW",
-  "model_mae_f": 0.6977868396413381,
-  "distribution": {
-    "61": 0.652017937219731,
-    "62": 0.27533632286995513,
-    "63": 0.0242152466367713,
-    "64": 0.0242152466367713,
-    "65": 0.0242152466367713
-  },
-  "bucket_probability_total": 1.0,
-  "largest_model_ask_gap": {
-    "ticker": "KXHIGHTLV-27JAN01-B61.5",
-    "event_ticker": "KXHIGHTLV-27JAN01",
-    "title": "Will the maximum temperature be 61-62\u00b0 on Jan 1, 2027?",
-    "subtitle": "61\u00b0 to 62\u00b0",
-    "strike_type": "between",
-    "floor_strike": 61.0,
-    "cap_strike": 62.0,
-    "yes_bid": 0.91,
-    "yes_ask": 0.92,
-    "last_price": 0.92,
-    "market_mid": 0.915,
-    "close_time": "2027-01-02T07:59:00Z",
-    "occurrence_datetime": "2027-01-02T15:00:00Z",
-    "updated_time": "2026-12-31T15:00:00.947389Z",
-    "model_probability": 0.9273542600896861,
-    "edge_vs_ask": 0.007354260089686093,
-    "difference": 0.012354260089686098
-  },
-  "research_status": "WEATHER RISK \u2014 WAIT",
+  "model_available": false,
+  "markets": [],
   "satellite": {
     "available": true,
     "risk": "HIGH",
     "summary": "Heavy observed cloud cover may be suppressing solar heating at KLAS",
-    "latest_cloud_fraction": 0.875,
-    "mean_cloud_fraction_2h": 0.9166666666666666,
-    "cloud_fraction_trend_2h": -0.125,
-    "latest_cloud_fraction_below_20000": 0.875,
-    "geocolor_image_url": "https://cdn.star.nesdis.noaa.gov/WFO/vef/GEOCOLOR/20270012140_GOES18-ABI-vef-GEOCOLOR-600x600.jpg",
-    "geocolor_time_utc": "2027-01-01T21:40:00+00:00",
-    "infrared_image_url": "https://cdn.star.nesdis.noaa.gov/WFO/vef/13/20270012140_GOES18-ABI-vef-13-600x600.jpg",
-    "infrared_time_utc": "2027-01-01T21:40:00+00:00",
+    "latest_cloud_fraction": 1.0,
+    "mean_cloud_fraction_2h": 1.0,
+    "cloud_fraction_trend_2h": null,
+    "latest_cloud_fraction_below_20000": 1.0,
+    "geocolor_image_url": "https://cdn.star.nesdis.noaa.gov/WFO/vef/GEOCOLOR/20270020910_GOES18-ABI-vef-GEOCOLOR-600x600.jpg",
+    "geocolor_time_utc": "2027-01-02T09:10:00+00:00",
+    "infrared_image_url": "https://cdn.star.nesdis.noaa.gov/WFO/vef/13/20270020920_GOES18-ABI-vef-13-600x600.jpg",
+    "infrared_time_utc": "2027-01-02T09:20:00+00:00",
     "errors": [],
     "image_note": "GOES images are a visual cross-check in this version. The shading label uses KLAS-observed sky cover and does not alter the validated temperature prediction.",
     "source": "NOAA/NESDIS/STAR GOES imagery + KLAS METAR sky cover"
   },
   "wethr": {
     "available": false,
-    "collected_at_local": "2027-01-01T14:06:42.531301-08:00",
+    "collected_at_local": "2027-01-02T01:35:57.680090-08:00",
     "models": {
       "HRRR": {
         "available": false,
@@ -360,7 +375,7 @@
     },
     "source": "Wethr.net Forecasts API v2",
     "research_only": true,
-    "observed_floor_f": 61.0
+    "observed_floor_f": 48.02
   },
   "wethr_observed_high": {
     "available": false,
@@ -368,19 +383,20 @@
     "omo_informed": false,
     "error": "401 Client Error: Unauthorized for url: https://wethr.net/api/v2/observations.php?station_code=KLAS&mode=wethr_high&logic=nws"
   },
+  "research_status": "WAITING FOR 8:00 AM MODEL",
   "historical_analogs": {
     "available": false
   },
-  "next_update_local": "2027-01-01T14:20:00-08:00",
+  "next_update_local": "2027-01-02T02:05:00-08:00",
   "model_accuracy": {
     "7_day": [
       {
         "model_name": "KLAS_MODEL",
         "forecasts": 14,
-        "mae_f": 0.8926157397566981,
-        "bias_f": 0.08334590571024846,
+        "mae_f": 0.8211871683281267,
+        "bias_f": -0.41665409428975153,
         "exact_pct": 28.57142857142857,
-        "within_1f_pct": 71.42857142857143,
+        "within_1f_pct": 78.57142857142857,
         "within_2f_pct": 100.0,
         "closest_wins": 13,
         "closest_win_pct": 92.85714285714286
@@ -389,36 +405,36 @@
         "model_name": "NWS_MORNING",
         "forecasts": 14,
         "mae_f": 1.3571428571428572,
-        "bias_f": -0.21428571428571427,
+        "bias_f": -0.7857142857142857,
         "exact_pct": 7.142857142857142,
         "within_1f_pct": 57.14285714285714,
         "within_2f_pct": 100.0,
-        "closest_wins": 4,
-        "closest_win_pct": 28.57142857142857
+        "closest_wins": 3,
+        "closest_win_pct": 21.428571428571427
       }
     ],
     "30_day": [
       {
         "model_name": "KLAS_MODEL",
-        "forecasts": 52,
-        "mae_f": 1.005608704866627,
-        "bias_f": 0.6033720090984718,
-        "exact_pct": 19.230769230769234,
-        "within_1f_pct": 69.23076923076923,
-        "within_2f_pct": 96.15384615384616,
-        "closest_wins": 39,
-        "closest_win_pct": 75.0
+        "forecasts": 53,
+        "mae_f": 1.0287566479400019,
+        "bias_f": 0.5209017766203025,
+        "exact_pct": 18.867924528301888,
+        "within_1f_pct": 67.9245283018868,
+        "within_2f_pct": 96.22641509433963,
+        "closest_wins": 40,
+        "closest_win_pct": 75.47169811320755
       },
       {
         "model_name": "NWS_MORNING",
-        "forecasts": 52,
-        "mae_f": 1.0384615384615385,
-        "bias_f": 0.038461538461538464,
-        "exact_pct": 26.923076923076923,
-        "within_1f_pct": 73.07692307692307,
-        "within_2f_pct": 96.15384615384616,
-        "closest_wins": 31,
-        "closest_win_pct": 59.61538461538461
+        "forecasts": 53,
+        "mae_f": 1.0377358490566038,
+        "bias_f": 0.018867924528301886,
+        "exact_pct": 26.41509433962264,
+        "within_1f_pct": 71.69811320754717,
+        "within_2f_pct": 98.11320754716981,
+        "closest_wins": 32,
+        "closest_win_pct": 60.37735849056604
       }
     ],
     "all_time": [
@@ -457,14 +473,14 @@
       },
       {
         "model_name": "KLAS_MODEL",
-        "forecasts": 525,
-        "mae_f": 0.7413524791828721,
-        "bias_f": 0.2191732176510826,
-        "exact_pct": 41.333333333333336,
-        "within_1f_pct": 81.14285714285714,
-        "within_2f_pct": 95.80952380952381,
-        "closest_wins": 273,
-        "closest_win_pct": 52.0
+        "forecasts": 527,
+        "mae_f": 0.7442315969089333,
+        "bias_f": 0.21264884111350735,
+        "exact_pct": 41.17647058823529,
+        "within_1f_pct": 81.02466793168881,
+        "within_2f_pct": 95.82542694497154,
+        "closest_wins": 275,
+        "closest_win_pct": 52.18216318785579
       },
       {
         "model_name": "GFS-MOS",
@@ -501,14 +517,14 @@
       },
       {
         "model_name": "NWS_MORNING",
-        "forecasts": 525,
-        "mae_f": 1.0342857142857143,
-        "bias_f": -0.18095238095238095,
-        "exact_pct": 34.285714285714285,
-        "within_1f_pct": 77.52380952380953,
-        "within_2f_pct": 91.80952380952381,
-        "closest_wins": 245,
-        "closest_win_pct": 46.666666666666664
+        "forecasts": 527,
+        "mae_f": 1.0379506641366223,
+        "bias_f": -0.18785578747628084,
+        "exact_pct": 34.15559772296015,
+        "within_1f_pct": 77.22960151802657,
+        "within_2f_pct": 91.84060721062619,
+        "closest_wins": 246,
+        "closest_win_pct": 46.67931688804554
       },
       {
         "model_name": "NBM",
@@ -526,29 +542,11 @@
   "progression": [
     {
       "checkpoint_hour": null,
-      "latest_precise_temp_f": 53.96,
-      "latest_temp_f": 54.0,
+      "latest_precise_temp_f": 48.02,
+      "latest_temp_f": 48.0,
       "six_hour_max_f": null,
       "model_predicted_high_f": null,
-      "nws_am_forecast_high_f": 60.0,
-      "weather_risk": "HIGH"
-    },
-    {
-      "checkpoint_hour": 12.0,
-      "latest_precise_temp_f": 59.0,
-      "latest_temp_f": 59.0,
-      "six_hour_max_f": 56.0,
-      "model_predicted_high_f": 60.0,
-      "nws_am_forecast_high_f": 60.0,
-      "weather_risk": "HIGH"
-    },
-    {
-      "checkpoint_hour": 14.0,
-      "latest_precise_temp_f": 60.980000000000004,
-      "latest_temp_f": 61.0,
-      "six_hour_max_f": 56.0,
-      "model_predicted_high_f": 61.0,
-      "nws_am_forecast_high_f": 60.0,
+      "nws_am_forecast_high_f": 55.0,
       "weather_risk": "HIGH"
     }
   ]
