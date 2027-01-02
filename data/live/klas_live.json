@@ -1,6 +1,6 @@
 {
   "date": "2027-01-02",
-  "updated_at_local": "2027-01-02T01:36:27.365120-08:00",
+  "updated_at_local": "2027-01-02T01:37:59.327465-08:00",
   "latest_metar_time": "2027-01-02T00:56:00-08:00",
   "latest_temp_f": 48.0,
   "latest_precise_temp_f": 48.02,
@@ -299,14 +299,24 @@
   },
   "radar": {
     "available": true,
-    "latest_time_utc": "2026-12-30T21:52:58+00:00",
-    "prior_time_utc": "2026-12-30T21:22:58+00:00",
+    "latest_time_utc": "2027-01-02T09:22:58+00:00",
+    "prior_time_utc": "2027-01-02T08:52:58+00:00",
     "current": {
-      "echo_fraction_by_radius": {},
+      "echo_fraction_by_radius": {
+        "0": 0.0,
+        "10": 0.0,
+        "25": 0.0,
+        "50": 0.0
+      },
       "nearest_echo_miles": null
     },
     "prior": {
-      "echo_fraction_by_radius": {},
+      "echo_fraction_by_radius": {
+        "0": 0.0,
+        "10": 0.0,
+        "25": 0.0,
+        "50": 0.0
+      },
       "nearest_echo_miles": null
     },
     "risk": "LOW",
@@ -335,7 +345,7 @@
   },
   "wethr": {
     "available": false,
-    "collected_at_local": "2027-01-02T01:35:57.680090-08:00",
+    "collected_at_local": "2027-01-02T01:37:43.027801-08:00",
     "models": {
       "HRRR": {
         "available": false,
